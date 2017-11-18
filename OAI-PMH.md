@@ -10,7 +10,7 @@ I record sono organizzati in dataset.
 
 ### Interrogare un OAI Data provider
 
-Il Data provider è interrogabile tramite 6 verbi:
+Il Data provider è interrogabile mediante 6 verbi:
 
 - Identify
 - ListMetadataFormats
@@ -21,7 +21,7 @@ Il Data provider è interrogabile tramite 6 verbi:
 
 #### Creiamo le URL per interrogare il Data provider
 
-protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro&nome_parametro=valore_parametro&... 
+`protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro&nome_parametro=valore_parametro&...`
 
 ###### Protocollo HTTP
 **https://** oppure **http://**
@@ -33,7 +33,7 @@ fc.cab.unipd.it/oaiprovider/
 catalogo.unipd.it/oai/oai2.php
 
 ###### Parametri della richiesta
-Il carattere **?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
+Il carattere '**?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
 E' sempre presente il nome_parametro **verb** e quindi la coppia **verb**=valore_parametro 
 
