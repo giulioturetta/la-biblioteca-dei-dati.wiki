@@ -24,27 +24,28 @@ Il Data provider è interrogabile mediante 6 verbi:
 `protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro&nome_parametro=valore_parametro&...`
 
 ###### Protocollo HTTP
-**https://** oppure **http://**
+`https://` oppure `http://`
 
 ###### PHAIDRA baseurl dell'oaiprovider
-fc.cab.unipd.it/oaiprovider/
+`fc.cab.unipd.it/oaiprovider/`
 
 ###### Catalogo baseurl dell'oaiprovider
-catalogo.unipd.it/oai/oai2.php
+`catalogo.unipd.it/oai/oai2.php`
 
 ###### Parametri della richiesta
-Il carattere '**?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
+Il carattere `?` indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
-E' sempre presente il nome_parametro **verb** e quindi la coppia **verb**=valore_parametro 
+E' sempre presente il nome_parametro `verb` e quindi la coppia `verb=valore_parametro`
 
-Possono essere presenti altre coppie **nome_parametro=valore_parametro** separate dal carattere '**&**' (AND logico).
+Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
 #### Interroghiamo il Data provider ed analizziamo le risposte
 
 ##### Identify
 
-###### PHAIDRA
+Restituisce le informazioni del modulo OAI-PMH del Data provider
 
+###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=Identify`
 
 ```xml
@@ -77,7 +78,6 @@ Possono essere presenti altre coppie **nome_parametro=valore_parametro** separat
 ```
 
 ###### Catalogo
-
 `http://catalogo.unipd.it/oai/oai2.php?verb=Identify`
 
 ```xml
@@ -116,20 +116,21 @@ Possono essere presenti altre coppie **nome_parametro=valore_parametro** separat
 
 ##### ListMetadataFormats
 
-###### PHAIDRA
+Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
+###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=ListMetadataFormats`
 
 ###### Catalogo
-
 `http://catalogo.unipd.it/oai/oai2.php?verb=ListMetadataFormats`
 
 ***
 
 ##### ListSets
 
-###### PHAIDRA
+Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider
 
+###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=ListSets`
 
 ```xml
@@ -151,15 +152,15 @@ Possono essere presenti altre coppie **nome_parametro=valore_parametro** separat
 ```
 
 ###### Catalogo
-
 `http://catalogo.unipd.it/oai/oai2.php?verb=ListSets`
 
 ***
 
 ##### ListRecords
 
-###### PHAIDRA
+Restituisce tutti i record esposti dal Data provider
 
+###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc`
 
 ###### CATALOGO
@@ -168,13 +169,14 @@ Possono essere presenti altre coppie **nome_parametro=valore_parametro** separat
 
 ##### ListRecords (di un dataset)
 
+Restituisce tutti i record di membri di un dataset
+
 Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono ottenere i record
 
-- nome_parametro **set**
-- valore_parametro **set_spec**
+- nome_parametro `set`
+- valore_parametro `valore_set_spec`
 
 ###### PHAIDRA
-
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc`
 
 ###### CATALOGO
@@ -182,13 +184,15 @@ Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono otten
 ***
 
 ##### GetRecord
+
+Restituisce uno specifico record individuato dal suo identificatore
+
 Dobbiamo fornire il parametro che identifica il record
 
-- nome_parametro **identifier**
-- valore_parametro **oai_record_identifier**
+- nome_parametro `identifier`
+- valore_parametro `identificatore_record`
 
 ###### PHAIDRA
-
 `http://fc.cab.unipd.it/oaiprovider/?verb=GetRecord&metadataPrefix=oai_dc&identifier=info:fedora/oai:cab.unipd.it:o:145514`
 
 ```xml
@@ -238,6 +242,5 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 </GetRecord></OAI-PMH>
 ```
-
 ###### CATALOGO
 
