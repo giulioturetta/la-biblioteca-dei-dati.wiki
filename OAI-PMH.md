@@ -16,8 +16,8 @@ Il Data provider è interrogabile tramite 6 verbi:
 - ListMetadataFormats
 - ListSets
 - ListRecords
-- GetRecord
 - ListRecords (di un dataset)
+- GetRecord
 
 #### Creiamo le URL per interrogare il Data provider
 
@@ -40,9 +40,13 @@ E' sempre presente il nome_parametro **verb** e quindi la coppia **verb**=valore
 Possono essere presenti altre coppie **nome_parametro=valore_parametro** separate dal carattere '**&**' (AND logico).
 
 #### Interroghiamo il Data provider ed analizziamo le risposte
+
 ##### Identify
 
-PHAIDRA: https://fc.cab.unipd.it/oaiprovider/?verb=Identify
+###### PHAIDRA
+
+`https://fc.cab.unipd.it/oaiprovider/?verb=Identify`
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
@@ -72,7 +76,9 @@ PHAIDRA: https://fc.cab.unipd.it/oaiprovider/?verb=Identify
 </OAI-PMH>
 ```
 
-Catalogo: http://catalogo.unipd.it/oai/oai2.php?verb=Identify
+###### Catalogo
+
+`http://catalogo.unipd.it/oai/oai2.php?verb=Identify`
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -110,15 +116,21 @@ Catalogo: http://catalogo.unipd.it/oai/oai2.php?verb=Identify
 
 ##### ListMetadataFormats
 
-PHAIDRA: https://fc.cab.unipd.it/oaiprovider/?verb=ListMetadataFormats
+###### PHAIDRA
 
-Catalogo: http://catalogo.unipd.it/oai/oai2.php?verb=ListMetadataFormats
+`https://fc.cab.unipd.it/oaiprovider/?verb=ListMetadataFormats`
+
+###### Catalogo
+
+`http://catalogo.unipd.it/oai/oai2.php?verb=ListMetadataFormats`
 
 ***
 
 ##### ListSets
 
-PHAIDRA: https://fc.cab.unipd.it/oaiprovider/?verb=ListSets
+###### PHAIDRA
+
+`https://fc.cab.unipd.it/oaiprovider/?verb=ListSets`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -138,27 +150,34 @@ PHAIDRA: https://fc.cab.unipd.it/oaiprovider/?verb=ListSets
 </OAI-PMH>
 ```
 
-Catalogo: http://catalogo.unipd.it/oai/oai2.php?verb=ListSets
+###### Catalogo
+
+`http://catalogo.unipd.it/oai/oai2.php?verb=ListSets`
 
 ***
 
 ##### ListRecords
 
-PHAIDRA: http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc
+###### PHAIDRA
 
-CATALOGO: 
+`http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc`
+
+###### CATALOGO
 
 ***
 
 ##### ListRecords (di un dataset)
+
 Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono ottenere i record
 
 - nome_parametro **set**
 - valore_parametro **set_spec**
 
-PHAIDRA: http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
+###### PHAIDRA
 
-CATALOGO: 
+`http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc`
+
+###### CATALOGO
 
 ***
 
@@ -168,7 +187,9 @@ Dobbiamo fornire il parametro che identifica il record
 - nome_parametro **identifier**
 - valore_parametro **oai_record_identifier**
 
-PHAIDRA: http://fc.cab.unipd.it/oaiprovider/?verb=GetRecord&metadataPrefix=oai_dc&identifier=info:fedora/oai:cab.unipd.it:o:145514
+###### PHAIDRA
+
+`http://fc.cab.unipd.it/oaiprovider/?verb=GetRecord&metadataPrefix=oai_dc&identifier=info:fedora/oai:cab.unipd.it:o:145514`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -218,10 +239,5 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 </GetRecord></OAI-PMH>
 ```
 
-CATALOGO: 
-
-
-
-
-
+###### CATALOGO
 
