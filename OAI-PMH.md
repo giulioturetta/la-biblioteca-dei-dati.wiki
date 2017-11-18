@@ -1,6 +1,6 @@
 # OAI-PMH
 
-E' un protocollo sviluppato dalla Open Archive Initiative[Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
+E' un protocollo sviluppato dalla [Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
 
 Il **Data provider** espone i metadati strutturati tramite il protocollo OAI-PMH.
 
@@ -35,7 +35,7 @@ catalogo.unipd.it/oai/oai2.php
 ###### Parametri della richiesta
 Il carattere '**?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborati dal server che li riceve.
 
-E' sempre presente la coppia nome_parametro **verb**=valore_parametro 
+E' sempre presente il nome_parametro **verb** e quindi la coppia **verb**=valore_parametro 
 
 Possono essere presenti altre coppie **nome_parametro=valore_parametro** separate dal carattere '**&**' (AND logico).
 
