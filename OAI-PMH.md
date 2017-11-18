@@ -33,7 +33,7 @@ fc.cab.unipd.it/oaiprovider/
 catalogo.unipd.it/oai/oai2.php
 
 ###### Parametri della richiesta
-Il carattere '**?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborati dal server che li riceve.
+Il carattere **?**' indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
 E' sempre presente il nome_parametro **verb** e quindi la coppia **verb**=valore_parametro 
 
