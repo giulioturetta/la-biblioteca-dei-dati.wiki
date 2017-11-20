@@ -171,9 +171,11 @@ Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 Restituisce gli identificatori di tutti i record esposti dal Data provider
 
 Si deve specificare lo schema dei metadati:
-- nome_parametro `metadataPrefix`
-- valore_parametro `oai_dc`
 
+| nome_parametro | valore_parametro |
+|----------------|------------------|
+| verb           | listIdentifiers  |
+| metadataPrefix | oai_dc           |
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&metadataPrefix=oai_dc`
