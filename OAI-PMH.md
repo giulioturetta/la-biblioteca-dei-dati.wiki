@@ -2,7 +2,7 @@
 
 E' un protocollo sviluppato dalla [Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
 
-Il **Data provider** espone i metadati strutturati tramite il protocollo OAI-PMH.
+Il **Data provider** espone i dati strutturati tramite il protocollo OAI-PMH.
 
 Il **Service provider** raccoglie i dati (_harvesting_) interrogando il modulo OAI-PMH del Data provider.
 
@@ -33,7 +33,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 `catalogo.unipd.it/oai/oai2.php`
 
 ###### Parametri della richiesta
-Il carattere `?` indica che le coppie nome_parametro=valore_parametro saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
+Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
 E' sempre presente il nome_parametro `verb` e quindi la coppia `verb=valore_parametro`
 
