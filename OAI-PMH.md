@@ -12,16 +12,16 @@ I record sono organizzati in dataset.
 
 Il Data provider è interrogabile mediante 6 verbi:
 
-- Identify
-- ListMetadataFormats
-- ListSets
-- ListRecords
-- ListRecords (di un dataset)
-- GetRecord
+1. Identify
+2. ListMetadataFormats
+3. ListIdentifiers
+4. ListSets
+5. ListRecords (tutti i record o di uno specifico dataset)
+6. GetRecord
 
-#### Creiamo le URL per interrogare il Data provider
+#### Creare le URL per interrogare il Data provider
 
-`protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro&nome_parametro=valore_parametro&...`
+`protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro + & + nome_parametro=valore_parametro + & + ...`
 
 ###### Protocollo HTTP
 `https://` oppure `http://`
@@ -39,9 +39,7 @@ E' sempre presente il nome_parametro `verb` e quindi la coppia `verb=valore_para
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
-#### Interroghiamo il Data provider ed analizziamo le risposte
-
-##### Identify
+#### 1. Identify
 
 Restituisce le informazioni del modulo OAI-PMH del Data provider
 
@@ -114,19 +112,171 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider
 
 ***
 
-##### ListMetadataFormats
+#### 2. ListMetadataFormats
 
 Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
 ###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=ListMetadataFormats`
 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2017-11-20T11:21:14Z</responseDate>
+  <request verb="ListMetadataFormats">https://fc.cab.unipd.it/oaiprovider/</request>
+<ListMetadataFormats>
+  <metadataFormat>
+    <metadataPrefix>oai_dc</metadataPrefix>
+    <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>
+    <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace>
+  </metadataFormat>
+</ListMetadataFormats>
+</OAI-PMH>
+```
+
 ###### Catalogo
 `http://catalogo.unipd.it/oai/oai2.php?verb=ListMetadataFormats`
 
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ 
+         http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+ <responseDate>2017-11-20T11:22:22Z</responseDate>
+ <request verb="ListMetadataFormats">http://catalogo.unipd.it/oai/oai2.php</request>
+ <ListMetadataFormats>
+  <metadataFormat>
+   <metadataPrefix>oai_dc</metadataPrefix>
+   <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>
+   <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace>
+  </metadataFormat>
+  <metadataFormat>
+   <metadataPrefix>puv_dc</metadataPrefix>
+   <schema>http://catalogo.unipd.it/oai-schemas/puv_dc/20101018/puv_dc.xsd</schema>
+   <metadataNamespace>http://catalogo.unipd.it/oai-schemas/puv_dc/</metadataNamespace>
+  </metadataFormat>
+ </ListMetadataFormats>
+</OAI-PMH>
+```
+
+
 ***
 
-##### ListSets
+#### 3. ListIdentifiers
+
+Restituisce gli identificatori di tutti i record esposti dal Data provider
+
+Si deve specificare lo schema dei metadati:
+- nome_parametro `metadataPrefix`
+- valore_parametro `oai_dc`
+
+
+###### PHAIDRA
+`http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&metadataPrefix=oai_dc`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2017-11-20T11:33:32Z</responseDate>
+  <request verb="ListIdentifiers" metadataPrefix="oai_dc">http://fc.cab.unipd.it/oaiprovider/</request>
+<ListIdentifiers>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100074</identifier>
+    <datestamp>2016-07-04T08:17:53Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100075</identifier>
+    <datestamp>2016-07-04T08:17:53Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100076</identifier>
+    <datestamp>2016-07-04T08:17:53Z</datestamp>
+  </header>
+<header>
+[...]
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100189</identifier>
+    <datestamp>2016-07-04T08:17:58Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:10018</identifier>
+    <datestamp>2017-03-04T15:04:24Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100190</identifier>
+    <datestamp>2016-07-04T08:17:58Z</datestamp>
+  </header>
+<resumptionToken cursor="0">X1332612804/1</resumptionToken>
+</ListIdentifiers>
+</OAI-PMH>
+```
+Si noti l'elemento individuato dal tag `resumptionToken`:
+```xml
+<resumptionToken cursor="0">X1332612804/1</resumptionToken>
+```
+Se `resumptionToken` è presente significa che il risultato dell'interrogazione è stato paginato ed è stata creata  una sessione.
+
+Il valore di tale elemento è un token che permette di visualizzare la pagina dei risultati successiva entro la durata della sessione configurata dal Service provider (600 secondi per PHAIDRA).
+
+E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazione rimuovendo il parametro `metadataPrefix` e aggiungendo il parametro:
+
+- nome_parametro `resumptionToken`
+- valore_parametro `valore_token`
+
+`http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&resumptionToken=X1332612804%2F1`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2017-11-20T12:02:14Z</responseDate>
+  <request verb="ListIdentifiers" resumptionToken="X1332612804/2">http://fc.cab.unipd.it/oaiprovider/</request>
+<ListIdentifiers>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100443</identifier>
+    <datestamp>2016-07-04T08:18:04Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100444</identifier>
+    <datestamp>2016-07-04T08:18:04Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100445</identifier>
+    <datestamp>2016-07-04T08:18:04Z</datestamp>
+  </header>
+<header>
+[...]
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100798</identifier>
+    <datestamp>2016-07-04T08:18:17Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100799</identifier>
+    <datestamp>2016-07-04T08:18:17Z</datestamp>
+  </header>
+<header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:10079</identifier>
+    <datestamp>2017-03-04T15:12:48Z</datestamp>
+  </header>
+<resumptionToken cursor="500">X1332612804/3</resumptionToken>
+</ListIdentifiers>
+</OAI-PMH>
+```
+
+###### Catalogo
+
+***
+
+#### 4. ListSets
 
 Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider
 
@@ -156,7 +306,7 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 
 ***
 
-##### ListRecords
+##### 5. ListRecords
 
 Restituisce tutti i record esposti dal Data provider
 
@@ -183,7 +333,7 @@ Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono otten
 
 ***
 
-##### GetRecord
+#### 6. GetRecord
 
 Restituisce uno specifico record individuato dal suo identificatore
 
