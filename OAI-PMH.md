@@ -1,6 +1,6 @@
 # OAI-PMH
 
-E' un protocollo sviluppato dalla [Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
+È un protocollo sviluppato dalla [Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
 
 Il **Data provider** espone i dati strutturati tramite il protocollo OAI-PMH.
 
@@ -21,7 +21,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 
 #### Creare le URL per interrogare il Data provider
 
-`protocollo_HTTP + baseurl + ? + nome_parametro=valore_parametro + & + nome_parametro=valore_parametro + & + ...`
+`protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + `...`
 
 ###### Protocollo HTTP
 `https://` oppure `http://`
@@ -35,13 +35,17 @@ Il Data provider è interrogabile mediante 6 verbi:
 ###### Parametri della richiesta
 Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
-E' sempre presente il nome_parametro `verb` e quindi la coppia `verb=valore_parametro`
+ sempre presente la coppia `verb=valore_parametro`
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
 #### 1. Identify
 
 Restituisce le informazioni del modulo OAI-PMH del Data provider
+
+| nome_parametro | valore_parametro |
+|----------------|------------------|
+| verb           | Identify     |
 
 ###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=Identify`
@@ -116,6 +120,11 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider
 
 Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
+
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listMetadataFormats    |
+
 ###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=ListMetadataFormats`
 
@@ -170,12 +179,10 @@ Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
 Restituisce gli identificatori di tutti i record esposti dal Data provider
 
-Si deve specificare lo schema dei metadati:
-
 | nome_parametro | valore_parametro |
 |----------------|------------------|
 | verb           | listIdentifiers  |
-| metadataPrefix | oai_dc           |
+| metadataPrefix | oai_dc`           |
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&metadataPrefix=oai_dc`
@@ -225,12 +232,14 @@ Si noti l'elemento individuato dal tag `resumptionToken`:
 ```
 Se `resumptionToken` è presente significa che il risultato dell'interrogazione è stato paginato ed è stata creata  una sessione.
 
-Il valore di tale elemento è un token che permette di visualizzare la pagina dei risultati successiva entro la durata della sessione configurata dal Service provider (600 secondi per PHAIDRA).
+Il valore di tale elemento è un token che permette di visualizzare la pagina dei risultati successiva entro la durata della sessione configurata dal Service provider.
 
 E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazione rimuovendo il parametro `metadataPrefix` e aggiungendo il parametro:
 
-- nome_parametro `resumptionToken`
-- valore_parametro `valore_token`
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listIdentifiers        |
+| resumptionToken| valore_token           |
 
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&resumptionToken=X1332612804%2F1`
 
@@ -282,6 +291,10 @@ E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazio
 
 Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider
 
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listSets               |
+
 ###### PHAIDRA
 `https://fc.cab.unipd.it/oaiprovider/?verb=ListSets`
 
@@ -312,8 +325,82 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 
 Restituisce tutti i record esposti dal Data provider
 
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listRecords            |
+| metadataPrefix | oai_dc                 |
+
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2017-11-20T17:05:41Z</responseDate>
+  <request verb="ListRecords" metadataPrefix="oai_dc">http://fc.cab.unipd.it/oaiprovider/</request>
+<ListRecords>
+<record>
+  <header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100074</identifier>
+    <datestamp>2016-07-04T08:17:53Z</datestamp>
+  </header>
+  <metadata>
+
+<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
+  <dc:coverage xml:lang="ita">Palermo</dc:coverage>
+  <dc:coverage xml:lang="ita">1870</dc:coverage>
+  <dc:language>ita</dc:language>
+  <dc:creator>Perez, G. (Giuseppe)</dc:creator>
+  <dc:date>2016-02-04T14:24:47.000Z</dc:date>
+  <dc:subject xml:lang="ita">BELF</dc:subject>
+  <dc:description xml:lang="ita">Palermo : Stab. tip. F. Lao, 1870
+
+http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_base=SBP01</dc:description>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:100074</dc:identifier>
+  <dc:format>image/jpeg</dc:format>
+  <dc:format.extent>451885 bytes</dc:format.extent>
+  <dc:type>Page</dc:type>
+  <dc:title xml:lang="ita">Vocabolario siciliano-italiano</dc:title>
+  <dc:publisher>Stab. tip. F. Lao</dc:publisher>
+</oai_dc:dc>
+  </metadata>
+</record>
+[...]
+<record>
+  <header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:100190</identifier>
+    <datestamp>2016-07-04T08:17:58Z</datestamp>
+  </header>
+  <metadata>
+
+<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
+  <dc:coverage xml:lang="ita">Palermo</dc:coverage>
+  <dc:coverage xml:lang="ita">1870</dc:coverage>
+  <dc:language>ita</dc:language>
+  <dc:creator>Perez, G. (Giuseppe)</dc:creator>
+  <dc:date>2016-02-04T14:36:04.000Z</dc:date>
+  <dc:subject xml:lang="ita">BELF</dc:subject>
+  <dc:description xml:lang="ita">Palermo : Stab. tip. F. Lao, 1870
+
+http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_base=SBP01</dc:description>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:100190</dc:identifier>
+  <dc:format>image/jpeg</dc:format>
+  <dc:format.extent>448583 bytes</dc:format.extent>
+  <dc:type>Page</dc:type>
+  <dc:title xml:lang="ita">Vocabolario siciliano-italiano</dc:title>
+  <dc:publisher>Stab. tip. F. Lao</dc:publisher>
+</oai_dc:dc>
+  </metadata>
+</record>
+<resumptionToken cursor="0">X43109165/1</resumptionToken>
+</ListRecords>
+</OAI-PMH>
+```
 
 ###### CATALOGO
 
@@ -321,15 +408,98 @@ Restituisce tutti i record esposti dal Data provider
 
 ##### ListRecords (di un dataset)
 
-Restituisce tutti i record di membri di un dataset
+Restituisce tutti i record membri di un dataset
 
-Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono ottenere i record
-
-- nome_parametro `set`
-- valore_parametro `valore_set_spec`
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listRecords            |
+| metadataPrefix | oai_dc               |
+| set            | valore_setSpec         |       
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2017-11-20T17:07:26Z</responseDate>
+  <request verb="ListRecords" metadataPrefix="oai_dc" set="PSMC">http://fc.cab.unipd.it/oaiprovider/</request>
+<ListRecords>
+<record>
+  <header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:145514</identifier>
+    <datestamp>2017-10-23T08:14:59Z</datestamp>
+    <setSpec>PSMC</setSpec>
+  </header>
+  <metadata>
+
+<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>All rights reserved</dc:rights>
+  <dc:source>Biblioteca di Storia, Perg.Sto.4</dc:source>
+  <dc:coverage xml:lang="ita">XIII, 1200, Italia, Veneto, Padova</dc:coverage>
+  <dc:language>lat</dc:language>
+  <dc:subject xml:lang="ita">Pergamena, Uberto, S. Maria di Montagnana, Gerardo, Padova, S. Maria delle Carceri, Giovanni, Livaldo</dc:subject>
+  <dc:description xml:lang="ita">Recto.
+
+Uberto chierico, sindaco e procuratore della chiesa di S. Maria di Montagnana, con il consenso dei suoi fratres, rinuncia all’appello da lui stesso presentato contro la sentenza emanata da Gerardo, vescovo di Padova, a favore della chiesa di S. Maria delle Carceri sulle decime novalium di Montagnana, riservandosi tuttavia lo ius in quartisio e ne promette l’osservanza a don Giovanni, preposto della controparte, con la fideiussione di prete Damiano. Lo stesso giorno, il medesimo ripete l’identico atto a d. Livaldo, priore della chiesa di S. Maria delle Carceri. Il 12 aprile successivo confermano e consentono due altri chierici di S. Maria di Montagnana.
+
+Originale  (A).
+
+“Le pergamene del Dipartimento di Storia dell’Università di Padova 1199-1236” p. 32-34
+http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_base=SBP01</dc:description>
+  <dc:identifier>hdl:11168/11.145514</dc:identifier>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:145514</dc:identifier>
+  <dc:format>image/jpeg (467030 bytes)</dc:format>
+  <dc:format>manuscript (width: 160 mm, height: 270 mm)</dc:format>
+  <dc:relation>http://phaidra.cab.unipd.it/o:145556</dc:relation>
+  <dc:relation>http://phaidra.cab.unipd.it/o:152073</dc:relation>
+  <dc:title xml:lang="ita">1200 marzo 8, S. Maria delle Carceri, in capitulo </dc:title>
+  <dc:type xml:lang="eng">Image</dc:type>
+  <dc:publisher>PHAIDRA University of Padova</dc:publisher>
+  <dc:contributor>Università di Padova - Biblioteca di Storia (Digitiser)</dc:contributor>
+</oai_dc:dc>
+  </metadata>
+</record>
+[...]
+<record>
+  <header>
+    <identifier>info:fedora/oai:cab.unipd.it:o:152071</identifier>
+    <datestamp>2017-10-23T08:14:59Z</datestamp>
+    <setSpec>PSMC</setSpec>
+  </header>
+  <metadata>
+
+<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>All rights reserved</dc:rights>
+  <dc:source>Biblioteca di Storia, Perg.Sto.29</dc:source>
+  <dc:coverage xml:lang="ita">XIV, Italia, Veneto, Padova</dc:coverage>
+  <dc:language>lat</dc:language>
+  <dc:subject xml:lang="ita">Pergamena, S. Maria delle Carceri</dc:subject>
+  <dc:description xml:lang="ita">Verso.
+
+Attergato.
+
+“Le pergamene del Dipartimento di Storia dell’Università di Padova 1199-1236” p. 105-106
+http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_base=SBP01</dc:description>
+  <dc:identifier>hdl:11168/11.152071</dc:identifier>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:152071</dc:identifier>
+  <dc:format>image/jpeg (483826 bytes)</dc:format>
+  <dc:format>manuscript (width: 160 mm, height: 150 mm)</dc:format>
+  <dc:relation>http://phaidra.cab.unipd.it/o:152070</dc:relation>
+  <dc:relation>http://phaidra.cab.unipd.it/o:152073</dc:relation>
+  <dc:title xml:lang="lat">1236 aprile 21, Montagnana, in contrata Canalis</dc:title>
+  <dc:type xml:lang="eng">Image</dc:type>
+  <dc:publisher>PHAIDRA University of Padova</dc:publisher>
+  <dc:contributor>Università di Padova - Biblioteca di Storia (Digitiser)</dc:contributor>
+</oai_dc:dc>
+  </metadata>
+</record>
+</ListRecords>
+</OAI-PMH>
+```
 
 ###### CATALOGO
 
@@ -339,10 +509,11 @@ Dobbiamo fornire il parametro che identifica il dataset di cui si vogliono otten
 
 Restituisce uno specifico record individuato dal suo identificatore
 
-Dobbiamo fornire il parametro che identifica il record
-
-- nome_parametro `identifier`
-- valore_parametro `identificatore_record`
+| nome_parametro | valore_parametro       |
+|----------------|------------------------|
+| verb           | listRecords            |
+| metadataPrefix | oai_dc                 |
+| identifier     | `info:fedora/oai:cab.unipd.it:o:nnnnnnn`|
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=GetRecord&metadataPrefix=oai_dc&identifier=info:fedora/oai:cab.unipd.it:o:145514`
