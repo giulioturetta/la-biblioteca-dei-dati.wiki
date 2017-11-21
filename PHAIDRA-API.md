@@ -2,9 +2,9 @@
 
 PHAIDRA espone i propri servizi e contenuti tramite delle web API.
 
-Mediante le API si possono ottenere i metadati degli oggetti digitali in formato XML o JSON (JavaScript Object Notation).
+Mediante le API si possono ottenere i metadati degli oggetti digitali come documenti XML o in formato JSON (JavaScript Object Notation).
 
-Le API permettono inoltre di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori e le relazioni di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
+Le API permettono di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori e le relazioni di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
 
 #### Eseguire operazioni con le PHAIDRA API
 
@@ -28,15 +28,15 @@ Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`
 
 Nel caso si voglia effettuare un'azione su uno specifico oggetto sarà composta come:
 
-`object/o:nnnnnn/` + `metodo delle PHAIDRA API`
+`object/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
-dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo delle PHAIDRA API` è uno dei metodi invocabili dalle PHAIDRA API.
+dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
 
 Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione sarà composta come:
 
-`collection/o:nnnnnn/` + `metodo delle PHAIDRA API`
+`collection/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
-dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo delle PHAIDRA API` è uno dei metodi invocabili dalle PHAIDRA API.
+dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
 
 ###### Parametri della richiesta alle PHAIDRA API
 
@@ -184,7 +184,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 </oai_dc:dc>
 ```
 
-Se non si fornisce alcun parametro nella richiesta il Dublin Core di un oggetto in PHAIDRA è restituito dalle API in formato JSON.
+Se non si fornisce alcun parametro nella richiesta, il Dublin Core di un oggetto in PHAIDRA è restituito dalle API in formato JSON.
 
 Solitamente nel browser un testo in formato JSON viene visualizzato come un'unica stringa di caratteri. Per ottenere una visualizzazione più leggibile si può far uso di servizi online come [http://jsbeautifier.org/](http://jsbeautifier.org/).
 
