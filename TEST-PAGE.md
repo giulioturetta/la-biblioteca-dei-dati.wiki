@@ -38,3 +38,11 @@ Foglio n° 1 de La Gran Carta del Padovano: mappa della città di Padova
 <dc:title>Titolo</dc:title>
 <dc:description>Descrizione</dc:description>
 ```
+
+```xml
+<!DOCTYPE nota SYSTEM "nota.dtd">
+```
+
+```xml
+https://phaidra.cab.unipd.it/api/object/o:268281/dc?format=xml 
+```
