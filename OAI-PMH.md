@@ -21,7 +21,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 
 #### Comporre le URL per interrogare il Data provider
 
-`protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + `...`
+`protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + ...
 
 ###### Protocollo HTTP
 `https://` oppure `http://`
