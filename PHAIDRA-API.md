@@ -16,7 +16,7 @@ Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo 
 
 ##### Comporre le URL per eseguire operazioni su PHAIDRA
 
-`https://phaidra.cab.unipd.it/api/` + `azione` + `?` `&` + `nome_parametro=valore_parametro` + `&` + ...
+`https://phaidra.cab.unipd.it/api/` + `azione` + `?` + `nome_parametro=valore_parametro` + `&` + ...
 
 ###### Baseurl delle PHAIDRA API
 
@@ -51,6 +51,10 @@ Dipendono dal metodo delle API invocato e possono essere opzionali.
 ##### 1. Ottenere gli Uwmetadata di un oggetto
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/uwmetadata?format=xml`
+
+| nome_parametro | valore_parametro |
+|----------------|------------------|
+| format         | xml              |
 
 ```xml
 
@@ -144,6 +148,10 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 ##### 2. Ottenere il Dublin Core di un oggetto
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/dc?format=xml`
+
+| nome_parametro | valore_parametro |
+|----------------|------------------|
+| format         | xml              |
 
 ```xml
 
@@ -272,7 +280,7 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 
 ***
 
-##### 4. Ottenere l'identificatore in PHIADRA degli oggetti membri di una collezione
+##### 4. Ottenere l'identificatore in PHAIDRA degli oggetti membri di una collezione
 
 ```json
 {
