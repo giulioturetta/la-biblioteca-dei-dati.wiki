@@ -41,7 +41,7 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 
 
 ### Esempio: Harvesting e conversione
-1. OAI Data Provider PHAIDRA
+1. OAI Data Provider PHAIDRA- BaseURL: https://fc.cab.unipd.it/oaiprovider/
 2. Richiamare la lista dei record del dataset Pergamene di Santa Maria delle Carceri: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
 
 ```
@@ -79,9 +79,9 @@ http://catalogo.unipd.it/F?func=find-c&ccl_term=IDN=PUV0777252&local_base=SBP01<
 inserire immagine
 
 5. Nella maschera Harvest OAI Data inserire:
-* Base URL OAI PHAIDRA
-* il codice setSpec della collezione PHAIDRA che si intende "harvestare"
-* in Metadata lo schema di metadati dell'OAI, nel caso PHAIDRA &metadataPrefix=oai_dc, quindi Dublin Core
+* Server = BaseURL OAI PHAIDRA
+* Set NAme = il codice setSpec della collezione PHAIDRA che si intende "harvestare"
+* Metadata = lo schema di metadati dell'OAI, nel caso PHAIDRA &metadataPrefix=oai_dc, quindi Dublin Core
 
 _Provare con harvesting da data provider polo VEA che espone i metadati anche in oai_unimarc_
 
@@ -125,21 +125,33 @@ _Provare con harvesting da data provider polo VEA che espone i metadati anche in
 =787  0\$nhttp://phaidra.cab.unipd.it/o:152073
 =856  41$uhttp://phaidra.cab.unipd.it/o:145556$zConnect to this object online.
 ```
-7. Analizzare il tracciato
+7. file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL
 
-8. E' possibile perfezionare/correggere OAIDCtoMARCXML.xsl?
+8. Esito della conversione e analisi del tracciato MARC
 
-9. Predisporre OAIDCtoUNIMARCXML.xsl
+9. E' possibile perfezionare/correggere OAIDCtoMARCXML.xsl?
 
-10. Ripetere la procedura di harvesting
+10. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
+
+11. Utilizzare UNIMARC tool
+
+12. Salvare il file.mrc
+
+13. Da Tools aprire UNIMARC tools e processare la conversione
+
+14. Aprire il file UNIMARC in MarcEditor e analizzare il tracciato convertito
+
+15. Visualizzare il file UNIMARC in ALeph
+
+16: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
+
+Discussione
 
 
+### Esempio: Generare record MARC da dati NON-MARC (La mia biblioteca, La mia biblioteca tecnica)
 
 
-
-### Esempio: Generare record MARC
-
-### Esempio: Editare record MARC
+### Esempio: Editare record MARC (illustrato in parte in Esempio Harvestin&Conversione)
 
 
 
