@@ -48,7 +48,9 @@ Dipendono dal metodo delle API invocato e possono essere opzionali.
 
 ***
 
-##### 1. Ottenere gli Uwmetadata di un oggetto
+##### 1. Uwmetadata di un oggetto
+
+Restituisce i medatati, secondo lo schema Uwmetadata, di un oggetto presente in PHAIDRA.
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/uwmetadata?format=xml`
 
@@ -145,7 +147,9 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 ***
 
-##### 2. Ottenere il Dublin Core di un oggetto
+##### 2. Dublin Core di un oggetto
+
+Restituisce i medatati, secondo lo schema Dublin Core, di un oggetto presente in PHAIDRA.
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/dc?format=xml`
 
@@ -270,7 +274,9 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 
 ***
 
-##### 3. Ottenere gli identificatori di un oggetto
+##### 3. Identificatori di un oggetto
+
+Restituisce gli identificatori di un oggetto presente in PHAIDRA.
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/id`
 
@@ -280,7 +286,9 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 
 ***
 
-##### 4. Ottenere l'identificatore in PHAIDRA degli oggetti membri di una collezione
+##### 4. Oggetti membri di una collezione
+
+Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
 ```json
 {
