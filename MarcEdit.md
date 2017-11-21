@@ -151,7 +151,7 @@ Discussione
 ### Esempio: Generare record MARC da dati NON-MARC (La mia biblioteca, La mia biblioteca tecnica)
 
 
-### Esempio: Editare record MARC (illustrato in parte in Esempio Harvestin&Conversione)
+### Esempio: Editare record MARC (illustrato in parte in Esempio Harvesting&Conversione)
 
 
 
