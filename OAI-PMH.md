@@ -39,6 +39,8 @@ Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno 
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
+***
+
 #### 1. Identify
 
 Restituisce le informazioni del modulo OAI-PMH del Data provider
@@ -224,6 +226,9 @@ Restituisce gli identificatori di tutti i record esposti dal Data provider
 </ListIdentifiers>
 </OAI-PMH>
 ```
+
+###### Catalogo
+
 Si noti l'elemento individuato dal tag `resumptionToken`:
 ```xml
 <resumptionToken cursor="0">X1332612804/1</resumptionToken>
@@ -316,6 +321,37 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 
 ###### Catalogo
 `http://catalogo.unipd.it/oai/oai2.php?verb=ListSets`
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ 
+         http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+ <responseDate>2017-11-21T08:34:59Z</responseDate>
+ <request verb="ListSets">http://catalogo.unipd.it/oai/oai2.php</request>
+[...]
+<set>
+    <setSpec>IT-PD0468</setSpec>
+    <setName>Emeroteca del Polo di Scienze Sociali Ca&#039; Borin</setName>
+    <setDescription>
+     <oai_dc:dc
+       xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+       xmlns:dc="http://purl.org/dc/elements/1.1/"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+       http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+       <dc:description>L&#039;emeroteca del Polo di Scienze Sociali possiede circa 600 riviste in formato cartaceo a scaffale aperto. Dalle postazioni Web si può accedere a tutto il materiale in formato elettronico, disponibile in rete di Ateneo, come banche dati bibliografiche, periodici elettronici, ecc. usando codice di autenticazione e password personali. Da agosto 2008 l&#039;emeroteca ospita il Centro di Documentazione Europea. La sala consultazione è attrezzata con 30 posti a sedere più un grande divano ed è accessibile a tutti. Altri 18 posti a sedere sono situati nell&#039;adiacente sala del Centro di documentazione europea (CDE). Il Centro di Documentazione Europea (CDE) dell&#039;Università degli studi di Padova è stato istituito  nel 1996 a seguito di una convenzione tra l&#039;Università e la Commissione europea. Dal 2006 è gestito dal centro UPE - Università di Padova per l&#039;Europa.</dc:description>
+     </oai_dc:dc>
+    </setDescription>
+   </set>
+   <set>
+    <setSpec>IT-PD0285</setSpec>
+    <setName>Biblioteca del Dipartimento di Scienze medico diagnostiche e terapie speciali - Anatomia patologica</setName>
+   </set>
+  </ListSets>
+</OAI-PMH>
+```
 
 ***
 
