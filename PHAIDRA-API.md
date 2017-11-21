@@ -4,7 +4,7 @@ PHAIDRA espone i propri servizi e contenuti tramite delle web API.
 
 Mediante le API si possono ottenere i metadati degli oggetti digitali come documenti XML o in formato JSON (JavaScript Object Notation).
 
-Le API permettono di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori e le relazioni di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
+Le API permettono di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
 
 #### Eseguire operazioni con le PHAIDRA API
 
@@ -26,25 +26,25 @@ Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`
 
 È l'azione che si vuole compiere mediante le PHAIDRA API. Si compone di un prefisso che individua il tipo di azione da compiere ed il metodo delle API da invocare.
 
-Nel caso si voglia effettuare un'azione su uno specifico oggetto sarà composta come:
+Nel caso si voglia effettuare un'azione su uno specifico oggetto, sarà composta come:
 
 `object/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
 dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
 
-Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione sarà composta come:
+Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione, sarà composta come:
 
 `collection/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
-dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
+dove `o:nnnnnn` è l'identificatore della collezione in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi delle API invocabili.
 
 ###### Parametri della richiesta alle PHAIDRA API
 
 Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
-Se è presente più di una coppia `nome_parametro=valore_parametro`, le coppie dovranno essere separate dal carattere & (AND logico).
+Se è presente più di una coppia `nome_parametro=valore_parametro`, le coppie dovranno essere separate dal carattere `&` (AND logico).
 
-Dipendono dal metodo delle API invocato e possono essere opzionali. 
+I parametri dipendono dal metodo delle API invocato e possono essere opzionali. 
 
 ***
 
@@ -331,7 +331,7 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 }
 ```
 
-##### Esempi di applicazione delle PHAIDRA API
+#### Esempi di applicazione delle PHAIDRA API
 
 Facendo uso dei metodi esposti dalle PHAIDRA API, è stato sviluppato un componente denominato **PHAIDRA Collection Viewer** che può essere incluso in un sito web esterno al fine di consentire la visualizzazione di una collezione presente in PHAIDRA.
 
