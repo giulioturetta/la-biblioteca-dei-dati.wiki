@@ -32,6 +32,10 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 
 ### Iniziare
 
+**Inserire immagine con set di programmi MarcEdit**
+
+* E' possibile selezionare fino a max 4 programmi
+* Selezionare: Harvest OAI record (raggiungibile anche da Add-ins)
 
 
 ### Esempio: Harvesting e conversione
