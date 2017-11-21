@@ -1,6 +1,6 @@
 ## Cos'è 
 
-[MarcEdit](http://marcedit.reeset.net/) è un editor di metadati sviluppato a partire dal 1999 da Terry Reese nell'ambito di un progetto di bonifica del catalgo della Oregon University.
+[MarcEdit](http://marcedit.reeset.net/) è un editor di metadati sviluppato a partire dal 1999 da Terry Reese nell'ambito di un progetto di bonifica del catalogo della Oregon University.
 
 ## Cosa fa
 
@@ -22,7 +22,24 @@ MARC SQL Explorer:  MarcEdit includes an SQL Explorer — a tool that allows use
 Blog di Terry Reese: http://blog.reeset.net
 
 Tutorial: http://marcedit.reeset.net/tutorials
+
+LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.illinois.edu/MarcEdit
 ...
 
+## Funzioni
+
 ## Proviamoci insieme
+
+### Iniziare
+
+
+
+### Esempio: Harvesting e conversione
+
+### Esempio: Generare record MARC
+
+
+
+
+
 
