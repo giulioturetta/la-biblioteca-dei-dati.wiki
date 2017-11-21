@@ -35,7 +35,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 ###### Parametri della richiesta
 Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
-È sempre presente la coppia `verb=valore_parametro`
+È sempre presente la coppia `verb=valore_parametro`.
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
@@ -45,7 +45,7 @@ Dipendono dal verbo con cui si interroga l'OAI provider e possono essere opziona
 
 #### 1. Identify
 
-Restituisce le informazioni del modulo OAI-PMH del Data provider
+Restituisce le informazioni del modulo OAI-PMH del Data provider.
 
 | nome_parametro | valore_parametro |
 |----------------|------------------|
@@ -122,7 +122,7 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider
 
 #### 2. ListMetadataFormats
 
-Restituisce gli schemi di metadati con i quali il Data Provider espone i record
+Restituisce gli schemi di metadati con i quali il Data Provider espone i record.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -179,7 +179,7 @@ Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
 #### 3. ListIdentifiers
 
-Restituisce gli identificatori di tutti i record esposti dal Data provider
+Restituisce gli identificatori di tutti i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro |
 |----------------|------------------|
@@ -294,7 +294,7 @@ E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazio
 
 #### 4. ListSets
 
-Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider
+Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -359,7 +359,7 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 
 ##### 5. ListRecords
 
-Restituisce tutti i record esposti dal Data provider
+Restituisce tutti i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -444,7 +444,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_bas
 
 ##### ListRecords (di un dataset)
 
-Restituisce tutti i record membri di un dataset
+Restituisce tutti i record membri di un dataset.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -543,7 +543,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 #### 6. GetRecord
 
-Restituisce uno specifico record individuato dal suo identificatore
+Restituisce uno specifico record individuato dal suo identificatore.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
