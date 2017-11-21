@@ -19,7 +19,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 5. ListRecords (tutti i record o di uno specifico dataset)
 6. GetRecord
 
-#### Creare le URL per interrogare il Data provider
+#### Comporre le URL per interrogare il Data provider
 
 `protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + `...`
 
