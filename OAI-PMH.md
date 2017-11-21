@@ -35,7 +35,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 ###### Parametri della richiesta
 Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
 
- sempre presente la coppia `verb=valore_parametro`
+È sempre presente la coppia `verb=valore_parametro`
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
@@ -120,7 +120,6 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider
 
 Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 
-
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
 | verb           | listMetadataFormats    |
@@ -172,7 +171,6 @@ Restituisce gli schemi di metadati con i quali il Data Provider espone i record
 </OAI-PMH>
 ```
 
-
 ***
 
 #### 3. ListIdentifiers
@@ -182,7 +180,7 @@ Restituisce gli identificatori di tutti i record esposti dal Data provider
 | nome_parametro | valore_parametro |
 |----------------|------------------|
 | verb           | listIdentifiers  |
-| metadataPrefix | oai_dc`           |
+| metadataPrefix | oai_dc           |
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=ListIdentifiers&metadataPrefix=oai_dc`
