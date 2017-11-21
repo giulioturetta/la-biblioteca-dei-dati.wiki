@@ -39,6 +39,8 @@ Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno 
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
+Dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali.
+
 ***
 
 #### 1. Identify
