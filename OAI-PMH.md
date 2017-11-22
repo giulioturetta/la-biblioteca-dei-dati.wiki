@@ -39,7 +39,7 @@ Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno 
 
 Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
 
-Dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali.
+I parametri dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali.
 
 ***
 
@@ -239,7 +239,7 @@ Se `resumptionToken` è presente significa che il risultato dell'interrogazione 
 
 Il valore di tale elemento è un token che permette di visualizzare la pagina dei risultati successiva entro la durata della sessione configurata dal Service provider.
 
-E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazione rimuovendo il parametro `metadataPrefix` e aggiungendo il parametro:
+E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazione rimuovendo il parametro `metadataPrefix` e aggiungendo il parametro `resumptionToken`.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
