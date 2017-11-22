@@ -8,16 +8,17 @@ MarcEdit 7 (versione in uso MarcEdit 6)
 
 * **MARC Editing**  
 * **MarcEditor**:  include molteplici funzioni di editing globale, espressioni regolari, supporto UTF-8 come anche la possibilità di configurare l'editor per l'uso di ogni set di caratteri supportati dal sistema
-* **RDA Helper**: disponibile sia come servizio stand alone sia come strumento integrato che permette agli utenti di prendere un set di metadati e generare automaticamente dati RDA specifici.
+* **RDA Helper**: disponibile sia come servizio stand alone sia come strumento integrato che di generare in automatico dati RDA a partire da set di metadati
 * **Delimited Text Translator**:  è uno strumento che permette di convertire in MARC dati da fogli di calcolo, Access ecc.
-* **Export as Tab Delimited**:  è uno strumento che permette l'esportazione di dati come delimited text
-* **Harvest OAI Data**:  è possibile raccogliere/harvest metadati dal un Data Provider OAI e convertire i record direttamente in record MARC. I formati supportati sono MARCXML, oaimarc, oai_dc, and MODS (ma è possibile introdurre anche proprie conversioni) 
+* **Export as Tab Delimited**:  è uno strumento che permette l'esportazione di dati come csv ecc. --> verificare
+* **Harvest OAI Data**:  è possibile raccogliere/harvest metadati da un Data Provider OAI con conversione diretta dei record in record MARC. I formati sorgente supportati sono MARCXML, oaimarc, oai_dc, and MODS (ma è possibile introdurre anche proprie conversioni) 
 * **XML Translations**:  supporta lo scambio di metadati da formati XML a formati non-XML, MARC incluso
-* **Characterset conversion**:  MarcEdit supports the ability to convert MARC records from one characterset to another.  This includes the traditional charactersets like MARC-8 (ANSEL) and UTF-8.  But it also includes support for any characterset currently supported by the operating system.  So users with MARC data in Traditional Chinese can utilize MarcEdit to convert that data to UTF-8.
-* Z39.50/SRU Client:  MarcEdit includes a built in Z39.50 and SRU client for interaction with other library systems.
-MARC SQL Explorer:  MarcEdit includes an SQL Explorer — a tool that allows users to export their data into either an SQLite or MySQL data and run SQL queries directly on the data to mine for information.
-* MARCValidator:  MarcEdit includes a number of tools to help users validate data and identify incorrectly structured MARC record data.
-* Many more features:  Like the ability to split, join, sort, etc. data in various formats.
+* **Characterset conversion**:  supporta la possibilità di convertire record MARC da set di caratteri differenti come MARC-8 (ANSEL) e UTF-8, ma supporta anche ogni altro set di caratteri in uso. Per esempio dati MARC in cinese classico possono essere convertiti in UTF-8 con MarcEdit
+* **Z39.50/SRU Client**:  include un built client Z39.50 and SRU per l'interazione con altri library system
+* **MARC SQL Explorer**:  include un SQL Explorer — uno strumento che consente di esportare dati nel proprio SQLite o dati MySQL e attivare queries SQL per estrarre informazioni
+* **MARC validator**:  include strumenti di validazione dei dati MARC e di identificazione di dati MARC strutturati non correttamente 
+* In più:  ogni azione di divisione, unione e organizzazione dei dati in formati eterogenei
+* --> aggiungere BIBFRAME
 
 ## Documentazione
 
@@ -41,7 +42,7 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 
 
 ### Esempio: Harvesting e conversione
-1. OAI Data Provider PHAIDRA- BaseURL: https://fc.cab.unipd.it/oaiprovider/
+1. OAI Data Provider PHAIDRA - BaseURL: https://fc.cab.unipd.it/oaiprovider/
 2. Richiamare la lista dei record del dataset Pergamene di Santa Maria delle Carceri: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
 
 ```
@@ -80,13 +81,14 @@ inserire immagine
 
 5. Nella maschera Harvest OAI Data inserire:
 * Server = BaseURL OAI PHAIDRA
-* Set NAme = il codice setSpec della collezione PHAIDRA che si intende "harvestare"
+* Set Name = il codice setSpec della collezione PHAIDRA che si intende "harvestare"
 * Metadata = lo schema di metadati dell'OAI, nel caso PHAIDRA &metadataPrefix=oai_dc, quindi Dublin Core
 
 _Provare con harvesting da data provider polo VEA che espone i metadati anche in oai_unimarc_
 
 * in Crosswalk selezionare il codice di conversione "OAIDCtoMARCXML.xsl"
 * aprire la directory MarcEdit XSLT e scorrere i diversi schemi di conversione
+* Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL
 * confermare OK e avvio harvesting
 
 6.  Si apre il MarcEditor visualizzando i record sorgente oai_dc convertiti in MARC21
@@ -125,25 +127,24 @@ _Provare con harvesting da data provider polo VEA che espone i metadati anche in
 =787  0\$nhttp://phaidra.cab.unipd.it/o:152073
 =856  41$uhttp://phaidra.cab.unipd.it/o:145556$zConnect to this object online.
 ```
-7. file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL
+8. Esito della conversione e analisi del tracciato MARC target
+* illustrare azioni di editing
 
-8. Esito della conversione e analisi del tracciato MARC
+9. Utilizzare UNIMARC tool per la conversione dei dati MARC212UNIMARC
 
-9. E' possibile perfezionare/correggere OAIDCtoMARCXML.xsl?
+12. Salvare il fileMARC21.mrc
 
-10. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
-
-11. Utilizzare UNIMARC tool
-
-12. Salvare il file.mrc
-
-13. Da Tools aprire UNIMARC tools e processare la conversione
+13. Da Tools aprire UNIMARC tools e processare la conversione MARC212UNIMARC
 
 14. Aprire il file UNIMARC in MarcEditor e analizzare il tracciato convertito
 
 15. Visualizzare il file UNIMARC in ALeph
 
-16: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
+16. Domanda: è possibile perfezionare/personalizzare oppure correggere lo schema di conversione OAIDCtoMARCXML?
+
+17. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
+
+18: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
 
 Discussione
 
