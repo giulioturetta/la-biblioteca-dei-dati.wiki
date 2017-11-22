@@ -1,7 +1,7 @@
 # 1. PHAIDRA API
 
 **Obiettivi**
-- Imparare come effettuare richieste alle PHAIDRA API
+- Imparare come eseguire operazioni con le PHAIDRA API
 - Costruire le URL delle richieste
 - Analizzare le risposte restituite
 
