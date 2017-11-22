@@ -6,11 +6,10 @@
 - Analizzare le risposte restituite
 
 **Sommario**
-- [Le API di PHAIDRA](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#le-api-di-phaidra)
-- [Eseguire operazioni con le PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#eseguire-operazioni-con-le-phaidra-api)
-- [Comporre le URL per eseguire operazioni in PHAIDRA](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#comporre-le-url-per-eseguire-operazioni-in-phaidra)
-- [Effettuare le richieste alle PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#effettuare-le-richieste-alle-phaidra-api)
-- [Esempi di applicazione delle PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#esempi-di-applicazione-delle-phaidra-api)
+- [Le API di PHAIDRA](#le-api-di-phaidra)
+- [Comporre le URL per eseguire operazioni in PHAIDRA](#comporre-le-url-per-eseguire-operazioni-in-phaidra)
+- [Effettuare le richieste alle PHAIDRA API](#effettuare-le-richieste-alle-phaidra-api)
+- [Esempi di applicazione delle PHAIDRA API](#esempi-di-applicazione-delle-phaidra-api)
 
 ***
 
@@ -21,8 +20,6 @@ PHAIDRA espone i propri servizi e contenuti tramite delle web API.
 Utilizzando le API si possono ottenere i metadati degli oggetti digitali in PHAIDRA come documenti XML o in formato JSON (JavaScript Object Notation).
 
 Le API permettono anche di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
-
-## Eseguire operazioni con le PHAIDRA API
 
 Le API possono compiere operazioni in PHAIDRA mediante delle richieste HTTP a delle URL.
 
