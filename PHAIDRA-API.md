@@ -15,7 +15,7 @@ Utilizzando le API si possono ottenere i metadati degli oggetti digitali in PHAI
 
 Le API permettono anche di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
 
-#### Eseguire operazioni con le PHAIDRA API
+## Eseguire operazioni con le PHAIDRA API
 
 Le API possono compiere operazioni in PHAIDRA mediante delle richieste HTTP a delle URL.
 
@@ -23,7 +23,7 @@ Le operazioni di dividono in operazioni di `GET` per ottenere informazioni da PH
 
 Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo https://github.com/phaidra/phaidra-api/wiki/Documentation.
 
-#### Comporre le URL per eseguire operazioni in PHAIDRA
+## Comporre le URL per eseguire operazioni in PHAIDRA
 
 `https://phaidra.cab.unipd.it/api/` + `azione` + `?` + `nome_parametro=valore_parametro` + `&` + ...
 
@@ -57,11 +57,11 @@ I parametri dipendono dal metodo delle API invocato e possono essere opzionali.
 
 ***
 
-#### Effettuare le richieste alle PHAIDRA API
+## Effettuare le richieste alle PHAIDRA API
 
 _Per ognuno dei punti seguenti copiate e incollate le URL in una nuova scheda del browser web._
 
-##### 1. Uwmetadata di un oggetto
+### 1. Uwmetadata di un oggetto
 
 Restituisce i medatati, secondo lo schema Uwmetadata, di un oggetto presente in PHAIDRA.
 
@@ -160,7 +160,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 ***
 
-##### 2. Dublin Core di un oggetto
+### 2. Dublin Core di un oggetto
 
 Restituisce i metadati, secondo lo schema Dublin Core, di un oggetto presente in PHAIDRA.
 
@@ -287,7 +287,7 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 
 ***
 
-##### 3. Identificatori di un oggetto
+### 3. Identificatori di un oggetto
 
 Restituisce gli identificatori di un oggetto presente in PHAIDRA.
 
@@ -299,7 +299,7 @@ Restituisce gli identificatori di un oggetto presente in PHAIDRA.
 
 ***
 
-##### 4. Oggetti membri di una collezione
+### 4. Oggetti membri di una collezione
 
 Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
@@ -346,7 +346,7 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
 ***
 
-##### 5. Metadati museali
+### 5. Metadati museali
 
 `https://phaidra.cab.unipd.it/api/object/o:333565/museo?format=xml`
 
@@ -440,7 +440,7 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
 ***
 
-#### Esempi di applicazione delle PHAIDRA API
+### Esempi di applicazione delle PHAIDRA API
 
 Facendo uso dei metodi esposti dalle PHAIDRA API, è stato sviluppato un componente denominato **PHAIDRA Collection Viewer** che può essere incluso in un sito web esterno al fine di consentire la visualizzazione di una collezione presente in PHAIDRA.
 
