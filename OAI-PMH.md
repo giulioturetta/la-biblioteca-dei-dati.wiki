@@ -5,6 +5,18 @@
 - Costruire le URL delle richieste
 - Analizzare le risposte restituite
 
+**Sommario**
+- [Il protocollo OAI-PMH](#il-protocollo-oai-pmh)
+- [Interrogare un OAI Data provider](#interrogare-un-oai-data-provider)
+- [Comporre le URL per interrogare un OAI Data provider](#comporre-le-url-per-interrogare-il-data-provider)
+- [Effettuare le richieste all'OAI Data provider](#effettuare-le-richieste-alloai-data-provider)
+  - [Identify](#1-identify)
+  - [ListMetadataFormats](#2-listmetadataformats)
+  - [ListIdentifiers](#3-listidentifiers)
+  - [ListSets](#4-listsets)
+  - [ListRecords](#5-listrecords)
+  - [ListRecords (di un Set)](#listrecords-di-un-set)
+  - [GetRecord](#6-getrecord)
 ***
 
 ## Il protocollo OAI-PMH
@@ -25,10 +37,10 @@ Il Data provider è interrogabile mediante 6 verbi:
 2. ListMetadataFormats
 3. ListIdentifiers
 4. ListSets
-5. ListRecords (tutti i record o di uno specifico dataset)
+5. ListRecords (tutti i record o di uno specifico Set)
 6. GetRecord
 
-## Comporre le URL per interrogare il Data provider
+## Comporre le URL per interrogare un OAI Data provider
 
 `protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + ...
 
