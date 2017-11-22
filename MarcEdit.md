@@ -132,19 +132,19 @@ _Provare con harvesting da data provider polo VEA che espone i metadati anche in
 
 9. Utilizzare UNIMARC tool per la conversione dei dati MARC212UNIMARC
 
-12. Salvare il fileMARC21.mrc
+10. Salvare il fileMARC21.mrc
 
-13. Da Tools aprire UNIMARC tools e processare la conversione MARC212UNIMARC
+11. Da Tools aprire UNIMARC tools e processare la conversione MARC212UNIMARC
 
-14. Aprire il file UNIMARC in MarcEditor e analizzare il tracciato convertito
+12. Aprire il file UNIMARC in MarcEditor e analizzare il tracciato convertito
 
-15. Visualizzare il file UNIMARC in ALeph
+13. Visualizzare il file UNIMARC in ALeph
 
-16. Domanda: è possibile perfezionare/personalizzare oppure correggere lo schema di conversione OAIDCtoMARCXML?
+14. Domanda: è possibile perfezionare/personalizzare oppure correggere lo schema di conversione OAIDCtoMARCXML?
 
-17. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
+15. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
 
-18: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
+16: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
 
 Discussione
 
