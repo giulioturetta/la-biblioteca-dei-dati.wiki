@@ -1,14 +1,23 @@
-# OAI-PMH
+# 2. OAI-PMH
+
+**Obiettivi**
+- Imparare come interrogare un OAI Data provider
+- Costruire le URL delle richieste
+- Analizzare le risposte restituite
+
+***
+
+## Il protocollo OAI-PMH
 
 È un protocollo sviluppato dalla [Open Archive Initiative](https://www.openarchives.org/pmh/) per consentire l’interoperabilità tra repository.
 
-Il **Data provider** espone i dati strutturati tramite il protocollo OAI-PMH.
+Il **Data provider** espone i dati strutturati secondo il protocollo OAI-PMH.
 
-Il **Service provider** raccoglie i dati (_harvesting_) interrogando il modulo OAI-PMH del Data provider.
+Il **Service provider** raccoglie i dati (_harvesting_) interrogando tramite il protocollo OAI-PMH il Data provider.
 
-I record sono organizzati in dataset.
+I record possono essere organizzati in Set per permettere un _harvesting_ selettivo.
 
-### Interrogare un OAI Data provider
+## Interrogare un OAI Data provider
 
 Il Data provider è interrogabile mediante 6 verbi:
 
@@ -19,7 +28,7 @@ Il Data provider è interrogabile mediante 6 verbi:
 5. ListRecords (tutti i record o di uno specifico dataset)
 6. GetRecord
 
-#### Comporre le URL per interrogare il Data provider
+## Comporre le URL per interrogare il Data provider
 
 `protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + ...
 
@@ -41,9 +50,11 @@ Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate 
 
 I parametri dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali.
 
-***
+## Effettuare le richieste all'OAI Data provider
 
-#### 1. Identify
+_Per ognuno dei seguenti punti copiare e incollare le URL in una nuova scheda del browser web._
+
+### 1. Identify
 
 Restituisce le informazioni del modulo OAI-PMH del Data provider.
 
@@ -120,9 +131,9 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider.
 
 ***
 
-#### 2. ListMetadataFormats
+### 2. ListMetadataFormats
 
-Restituisce gli schemi di metadati con i quali il Data Provider espone i record.
+Restituisce gli schemi di metadati con i quali il Data provider espone i record.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -177,7 +188,7 @@ Restituisce gli schemi di metadati con i quali il Data Provider espone i record.
 
 ***
 
-#### 3. ListIdentifiers
+### 3. ListIdentifiers
 
 Restituisce gli identificatori di tutti i record esposti dal Data provider.
 
@@ -228,8 +239,6 @@ Restituisce gli identificatori di tutti i record esposti dal Data provider.
 </ListIdentifiers>
 </OAI-PMH>
 ```
-
-###### Catalogo
 
 Si noti l'elemento individuato dal tag `resumptionToken`:
 ```xml
@@ -288,11 +297,9 @@ E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazio
 </OAI-PMH>
 ```
 
-###### Catalogo
-
 ***
 
-#### 4. ListSets
+### 4. ListSets
 
 Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider.
 
@@ -357,7 +364,7 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 
 ***
 
-##### 5. ListRecords
+### 5. ListRecords
 
 Restituisce tutti i record esposti dal Data provider.
 
@@ -438,13 +445,11 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_bas
 </OAI-PMH>
 ```
 
-###### CATALOGO
-
 ***
 
-##### ListRecords (di un dataset)
+### ListRecords (di un Set)
 
-Restituisce tutti i record membri di un dataset.
+Restituisce tutti i record membri di un Set.
 
 | nome_parametro | valore_parametro       |
 |----------------|------------------------|
@@ -537,11 +542,9 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 </OAI-PMH>
 ```
 
-###### CATALOGO
-
 ***
 
-#### 6. GetRecord
+### 6. GetRecord
 
 Restituisce uno specifico record individuato dal suo identificatore.
 
@@ -601,5 +604,3 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 </GetRecord></OAI-PMH>
 ```
-###### CATALOGO
-
