@@ -7,12 +7,12 @@ MarcEdit 7 (versione in uso MarcEdit 6)
 ## Cosa fa
 
 * **MARC Editing**  
-* **MarcEditor**:  include molteplici funzioni di editing globale, espressioni regolari, supporto UTF-8 come anche la possibilità di configurare l'editor per l'uso di ogni set di caratteri supportati dal sistema
+* **MarcEditor**:  include molteplici funzioni di editing globale, espressioni regolari, supporto UTF-8 come anche la possibilità di configurare l'editor per l'uso di ogni set di caratteri supportato dal sistema
 * **RDA Helper**: disponibile sia come servizio stand alone sia come strumento integrato che di generare in automatico dati RDA a partire da set di metadati
 * **Delimited Text Translator**:  è uno strumento che permette di convertire in MARC dati da fogli di calcolo, Access ecc.
-* **Export as Tab Delimited**:  è uno strumento che permette l'esportazione di dati come csv ecc. --> verificare
+* **Export as Tab Delimited**:  è uno strumento che permette l'esportazione di dati in csv ecc. --> verificare
 * **Harvest OAI Data**:  è possibile raccogliere/harvest metadati da un Data Provider OAI con conversione diretta dei record in record MARC. I formati sorgente supportati sono MARCXML, oaimarc, oai_dc, and MODS (ma è possibile introdurre anche proprie conversioni) 
-* **XML Translations**:  supporta lo scambio di metadati da formati XML a formati non-XML, MARC incluso
+* **XML Translations**:  supporta lo scambio e la conversione di metadati da formati XML a formati non-XML, formati MARC incluso
 * **Characterset conversion**:  supporta la possibilità di convertire record MARC da set di caratteri differenti come MARC-8 (ANSEL) e UTF-8, ma supporta anche ogni altro set di caratteri in uso. Per esempio dati MARC in cinese classico possono essere convertiti in UTF-8 con MarcEdit
 * **Z39.50/SRU Client**:  include un built client Z39.50 and SRU per l'interazione con altri library system
 * **MARC SQL Explorer**:  include un SQL Explorer — uno strumento che consente di esportare dati nel proprio SQLite o dati MySQL e attivare queries SQL per estrarre informazioni
