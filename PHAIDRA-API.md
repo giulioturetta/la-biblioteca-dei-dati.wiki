@@ -59,7 +59,7 @@ I parametri dipendono dal metodo delle API invocato e possono essere opzionali.
 
 #### Effettuare le richieste alle PHAIDRA API
 
-_Per ognuno dei punti seguenti copiate e incollate le URL in una scheda del browser web._
+_Per ognuno dei punti seguenti copiate e incollate le URL in una nuova scheda del browser web._
 
 ##### 1. Uwmetadata di un oggetto
 
