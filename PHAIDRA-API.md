@@ -1,38 +1,47 @@
-# PHAIDRA API
+# 1. PHAIDRA API
+
+**Obiettivi**
+- Imparare come effettuare richieste alle PHAIDRA API
+- Costruire le URL delle richieste
+- Analizzare le risposte restituite
+
+***
+
+## Le API di PHAIDRA
 
 PHAIDRA espone i propri servizi e contenuti tramite delle web API.
 
-Mediante le API si possono ottenere i metadati degli oggetti digitali come documenti XML o in formato JSON (JavaScript Object Notation).
+Utilizzando le API si possono ottenere i metadati degli oggetti digitali in PHAIDRA come documenti XML o in formato JSON (JavaScript Object Notation).
 
-Le API permettono di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
+Le API permettono anche di ottenere, ad esempio, gli oggetti membri di una collezione, gli identificatori di un oggetto e di eseguire operazioni, previa autenticazione, di modifica e creazione di oggetti digitali in PHAIDRA.
 
 #### Eseguire operazioni con le PHAIDRA API
 
-Le API possono compiere operazioni su PHAIDRA mediante delle richieste HTTP a delle URL.
+Le API possono compiere operazioni in PHAIDRA mediante delle richieste HTTP a delle URL.
 
 Le operazioni di dividono in operazioni di `GET` per ottenere informazioni da PHAIDRA ed operazioni di `POST`, solitamente autenticate, per apportare modifiche a PHAIDRA.
 
 Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo https://github.com/phaidra/phaidra-api/wiki/Documentation.
 
-##### Comporre le URL per eseguire operazioni su PHAIDRA
+#### Comporre le URL per eseguire operazioni in PHAIDRA
 
 `https://phaidra.cab.unipd.it/api/` + `azione` + `?` + `nome_parametro=valore_parametro` + `&` + ...
 
 ###### Baseurl delle PHAIDRA API
 
-Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`
+Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`.
 
 ###### Azione delle PHAIDRA API
 
 È l'azione che si vuole compiere mediante le PHAIDRA API. Si compone di un prefisso che individua il tipo di azione da compiere ed il metodo delle API da invocare.
 
-Nel caso si voglia effettuare un'azione su uno specifico oggetto, sarà composta come:
+Nel caso si voglia effettuare un'azione su uno specifico oggetto, l'azione sarà composta come:
 
 `object/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
 dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
 
-Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione, sarà composta come:
+Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione, l'azione sarà composta come:
 
 `collection/o:nnnnnn/` + `metodo_PHAIDRA_API`
 
@@ -47,6 +56,10 @@ Se è presente più di una coppia `nome_parametro=valore_parametro`, le coppie d
 I parametri dipendono dal metodo delle API invocato e possono essere opzionali. 
 
 ***
+
+#### Effettuare le richieste alle PHAIDRA API
+
+_Per ognuno dei punti seguenti copiate e incollate le URL in una scheda del browser web._
 
 ##### 1. Uwmetadata di un oggetto
 
@@ -149,7 +162,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 ##### 2. Dublin Core di un oggetto
 
-Restituisce i medatati, secondo lo schema Dublin Core, di un oggetto presente in PHAIDRA.
+Restituisce i metadati, secondo lo schema Dublin Core, di un oggetto presente in PHAIDRA.
 
 `https://phaidra.cab.unipd.it/api/object/o:144939/dc?format=xml`
 
@@ -424,6 +437,8 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
   </OA>
 </schede>
 ```
+
+***
 
 #### Esempi di applicazione delle PHAIDRA API
 
