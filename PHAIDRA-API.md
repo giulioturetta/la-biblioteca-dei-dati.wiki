@@ -5,6 +5,13 @@
 - Costruire le URL delle richieste
 - Analizzare le risposte restituite
 
+**Sommario**
+- [Le API di PHAIDRA](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#le-api-di-phaidra)
+- [Eseguire operazioni con le PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#eseguire-operazioni-con-le-phaidra-api)
+- [Comporre le URL per eseguire operazioni in PHAIDRA](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#comporre-le-url-per-eseguire-operazioni-in-phaidra)
+- [Effettuare le richieste alle PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#effettuare-le-richieste-alle-phaidra-api)
+- [Esempi di applicazione delle PHAIDRA API](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/PHAIDRA-API#esempi-di-applicazione-delle-phaidra-api)
+
 ***
 
 ## Le API di PHAIDRA
