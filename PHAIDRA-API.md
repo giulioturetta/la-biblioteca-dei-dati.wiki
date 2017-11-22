@@ -8,7 +8,7 @@ Le API permettono di ottenere, ad esempio, gli oggetti membri di una collezione,
 
 #### Eseguire operazioni con le PHAIDRA API
 
-Le API possono compiere operazioni su PHAIDRA mediante delle chiamate HTTP a delle URL.
+Le API possono compiere operazioni su PHAIDRA mediante delle richieste HTTP a delle URL.
 
 Le operazioni di dividono in operazioni di `GET` per ottenere informazioni da PHAIDRA ed operazioni di `POST`, solitamente autenticate, per apportare modifiche a PHAIDRA.
 
@@ -329,6 +329,100 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
     }]
   }
 }
+```
+
+***
+
+##### 5. Metadati museali
+
+`https://phaidra.cab.unipd.it/api/object/o:333565/museo?format=xml`
+
+| nome_parametro | valore_parametro |
+|----------------|------------------|
+| format         | xml              |
+
+```xml
+<schede>
+  <OA>
+    <CD hint="CODICI">
+      <TSK hint="Tipo scheda">OA</TSK>
+    </CD>
+    <AC hint="ALTRI CODICI">
+      <ACC hint="Altro codice bene">MB5</ACC>
+    </AC>
+    <OG hint="OGGETTO">
+      <OGT hint="OGGETTO">
+        <OGTD hint="Definizione">Statuetta</OGTD>
+      </OGT>
+      <SGT hint="SOGGETTO">
+        <SGTI hint="Identificazione">San Giovanni Battista</SGTI>
+      </SGT>
+    </OG>
+    <LC hint="LOCALIZZAZIONE GEOGRAFICO-AMMINISTRATIVA">
+      <LDC hint="COLLOCAZIONE SPECIFICA">
+        <LDCM hint="Denominazione raccolta">Museo di Scienze Archeologiche e d&apos;Arte</LDCM>
+      </LDC>
+    </LC>
+    <LA hint="ALTRE LOCALIZZAZIONI GEOGRAFICO-AMMINISTRATIVE">
+      <TCL hint="Tipo di localizzazione">Provenienza</TCL>
+      <PRV hint="LOCALIZZAZIONE GEOGRAFICO-AMMINISTRATIVA">
+        <PRVS hint="Stato">Italia</PRVS>
+        <PRVR hint="Regione">Veneto</PRVR>
+        <PRVP hint="Provincia">PD</PRVP>
+        <PRVC hint="Comune">Padova</PRVC>
+      </PRV>
+      <PRC hint="COLLOCAZIONE SPECIFICA">
+        <PRCM hint="Denominazione raccolta">Collezione Mantova Benavides</PRCM>
+      </PRC>
+    </LA>
+    <LA hint="ALTRE LOCALIZZAZIONI GEOGRAFICO-AMMINISTRATIVE">
+      <TCL hint="Tipo di localizzazione">Provenienza</TCL>
+      <PRV hint="LOCALIZZAZIONE GEOGRAFICO-AMMINISTRATIVA">
+        <PRVS hint="Stato">Italia</PRVS>
+        <PRVR hint="Regione">Veneto</PRVR>
+        <PRVP hint="Provincia">PD</PRVP>
+        <PRVC hint="Comune">Padova</PRVC>
+      </PRV>
+      <PRC hint="COLLOCAZIONE SPECIFICA">
+        <PRCM hint="Denominazione raccolta">Collezione Vallisneri</PRCM>
+      </PRC>
+    </LA>
+    <DT hint="CRONOLOGIA">
+      <DTZ hint="CRONOLOGIA GENERICA">
+        <DTZG hint="Secolo">sec. XVI</DTZG>
+        <DTZS hint="Frazione di secolo">Inizio</DTZS>
+      </DTZ>
+    </DT>
+    <AU hint="DEFINIZIONE CULTURALE">
+      <ATB hint="AMBITO CULTURALE">
+        <ATBD hint="Denominazione">bottega dei Lombardo</ATBD>
+      </ATB>
+    </AU>
+    <MT hint="DATI TECNICI">
+      <MTC hint="Materia e tecnica">Marmo/ scalpellatura/ levigatura</MTC>
+      <MIS hint="MISURE">
+        <MISU hint="Unità">cm</MISU>
+        <MISA hint="Altezza">54</MISA>
+        <MISL hint="Larghezza">20.5</MISL>
+      </MIS>
+    </MT>
+    <DA hint="DATI ANALITICI">
+      <DES hint="DESCRIZIONE">
+        <DESO hint="Indicazioni sull&apos;oggetto">Statua maschile stante conservata in due parti. Il personaggio rappresentato è San Giovanni Battista. Il santo è rappresentato stante: il vestito di pelle appare allo stato di abbozzo, ugualmente è abbozzato il braccio sinistro che, forse, reggeva un oggetto. Sempre sulla sinistra, addossata alla veste, resta piccola parte di una pianta (palma?) di cui si intravvede sul basamento, a lato del piede sinistro, un piccolo tratto del tronco. La critica, approfondendo l&apos;analisi dell&apos;opera e i confronti con altre opere di sicura attribuzione, è arrivata a proporne la realizzazione alla bottega dei Lombardo.</DESO>
+      </DES>
+    </DA>
+    <TU hint="CONDIZIONE GIURIDICA E VINCOLI">
+      <CDG hint="CONDIZIONE GIURIDICA">
+        <CDGS hint="Indicazione specifica">Università degli Studi di Padova</CDGS>
+      </CDG>
+    </TU>
+    <DO hint="FONTI E DOCUMENTI DI RIFERIMENTO">
+      <BIL hint="Citazione completa">Benacchio Flores D&apos;Arcais Malvina , Vita e opere di Tiziano Aspetti VI, in Bollettino del Museo Civico di Padova, X-XI (1934-39), pp. 96-100.</BIL>
+      <BIL hint="Citazione completa">Semenzato Camillo, Alcune opere della Raccolta Benavides al Liviano, in Bollettino del Museo Civico di Padova, XLV (1956), p. 110, n. X, nota 13.</BIL>
+      <BIL hint="Citazione completa">Attardi Luisa, 102. San Giovanni Battista, in Un Museo di Antichità nella Padova del Cinquecento. La raccolta di Marco Mantova Benavides all&apos;Università di Padova, a cura di Irene Favaretto, Alessandra Menegazzi, Roma, Giorgio Bretschneider, 2013, pp.127-128.</BIL>
+    </DO>
+  </OA>
+</schede>
 ```
 
 #### Esempi di applicazione delle PHAIDRA API
