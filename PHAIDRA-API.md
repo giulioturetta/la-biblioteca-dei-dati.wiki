@@ -5,6 +5,8 @@
 - Costruire le URL delle richieste
 - Analizzare le risposte restituite
 
+***
+
 **Sommario**
 - [Le API di PHAIDRA](#le-api-di-phaidra)
 - [Comporre le URL per eseguire operazioni in PHAIDRA](#comporre-le-url-per-eseguire-operazioni-in-phaidra)
@@ -72,7 +74,7 @@ Restituisce i medatati, secondo lo schema Uwmetadata, di un oggetto presente in 
 `https://phaidra.cab.unipd.it/api/object/o:144939/uwmetadata?format=xml`
 
 | nome_parametro | valore_parametro |
-|----------------|------------------|
+|:----------------:|:------------------:|
 | format         | xml              |
 
 ```xml
@@ -171,7 +173,7 @@ Restituisce i metadati, secondo lo schema Dublin Core, di un oggetto presente in
 `https://phaidra.cab.unipd.it/api/object/o:144939/dc?format=xml`
 
 | nome_parametro | valore_parametro |
-|----------------|------------------|
+|:----------------:|:------------------:|
 | format         | xml              |
 
 ```xml
@@ -355,7 +357,7 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 `https://phaidra.cab.unipd.it/api/object/o:333565/museo?format=xml`
 
 | nome_parametro | valore_parametro |
-|----------------|------------------|
+|:----------------:|:------------------:|
 | format         | xml              |
 
 ```xml
