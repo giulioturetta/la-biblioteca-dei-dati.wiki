@@ -5,6 +5,8 @@
 - Costruire le URL delle richieste
 - Analizzare le risposte restituite
 
+***
+
 **Sommario**
 - [Il protocollo OAI-PMH](#il-protocollo-oai-pmh)
 - [Interrogare un OAI Data provider](#interrogare-un-oai-data-provider)
@@ -71,7 +73,7 @@ _Per ognuno dei seguenti punti copiare e incollare le URL in una nuova scheda de
 Restituisce le informazioni del modulo OAI-PMH del Data provider.
 
 | nome_parametro | valore_parametro |
-|----------------|------------------|
+|:----------------:|:------------------:|
 | verb           | Identify     |
 
 ###### PHAIDRA
@@ -148,7 +150,7 @@ Restituisce le informazioni del modulo OAI-PMH del Data provider.
 Restituisce gli schemi di metadati con i quali il Data provider espone i record.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listMetadataFormats    |
 
 ###### PHAIDRA
@@ -205,7 +207,7 @@ Restituisce gli schemi di metadati con i quali il Data provider espone i record.
 Restituisce gli identificatori di tutti i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro |
-|----------------|------------------|
+|:----------------:|:------------------:|
 | verb           | listIdentifiers  |
 | metadataPrefix | oai_dc           |
 
@@ -263,7 +265,7 @@ Il valore di tale elemento è un token che permette di visualizzare la pagina de
 E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazione rimuovendo il parametro `metadataPrefix` e aggiungendo il parametro `resumptionToken`.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listIdentifiers        |
 | resumptionToken| valore_token           |
 
@@ -316,7 +318,7 @@ E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazio
 Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listSets               |
 
 ###### PHAIDRA
@@ -381,7 +383,7 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 Restituisce tutti i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listRecords            |
 | metadataPrefix | oai_dc                 |
 
@@ -464,7 +466,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_bas
 Restituisce tutti i record membri di un Set.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listRecords            |
 | metadataPrefix | oai_dc               |
 | set            | valore_setSpec         |       
@@ -561,7 +563,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 Restituisce uno specifico record individuato dal suo identificatore.
 
 | nome_parametro | valore_parametro       |
-|----------------|------------------------|
+|:----------------:|:------------------------:|
 | verb           | listRecords            |
 | metadataPrefix | oai_dc                 |
 | identifier     | `info:fedora/oai:cab.unipd.it:o:nnnnnnn`|
