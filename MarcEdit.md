@@ -1,3 +1,20 @@
+# 3. MarcEdit
+
+**Obiettivi**
+- Avvio all'uso di un editor di metadati
+- 
+- 
+
+***
+
+**Sommario**
+- [Introduzione a MarcEdit](#Cos'è)
+- [Funzioni](#Funzioni)
+- [Esercitazioni](#Proviamoci-insieme)
+ -[Harvesting e conversione](#Harvesting-e-conversioni)
+
+
+
 ## Cos'è 
 
 [MarcEdit](http://marcedit.reeset.net/) è un editor di metadati sviluppato a partire dal 1999 da Terry Reese nell'ambito di un progetto di bonifica del catalogo della Oregon University.
