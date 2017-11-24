@@ -9,7 +9,7 @@
 
 **Sommario**
 - [Le API di PHAIDRA](#le-api-di-phaidra)
-- [Comporre le URL per eseguire operazioni in PHAIDRA](#comporre-le-url-per-eseguire-operazioni-in-phaidra)
+- [Comporre le URL per interrogare le PHAIDRA API](#comporre-le-url-per-interrogare-le-phaidra-api)
 - [Effettuare le richieste alle PHAIDRA API](#effettuare-le-richieste-alle-phaidra-api)
 - [Esempi di applicazione delle PHAIDRA API](#esempi-di-applicazione-delle-phaidra-api)
 
@@ -31,7 +31,7 @@ Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo 
 
 ***
 
-## Comporre le URL per eseguire operazioni in PHAIDRA
+## Comporre le URL per interrogare le PHAIDRA API
 
 `https://phaidra.cab.unipd.it/api/` + `azione` + `?` + `nome_parametro=valore_parametro` + `&` + ...
 
@@ -148,33 +148,9 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
     }, {
       "ui_value": "http:\/\/phaidra.cab.unipd.it\/o:144939",
       "xmlname": "identifier"
-    }, {
-      "ui_value": "image\/jpeg (1348603 bytes)",
-      "xmlname": "format"
-    }, {
-      "ui_value": "manuscript (width: 150 mm, height: 450 mm)",
-      "xmlname": "format"
-    }, {
-      "ui_value": "http:\/\/phaidra.cab.unipd.it\/o:145104",
-      "xmlname": "relation"
-    }, {
-      "ui_value": "http:\/\/phaidra.cab.unipd.it\/o:152073",
-      "xmlname": "relation"
-    }, {
-      "attributes": [{
-        "ui_value": "ita",
-        "xmlname": "xml:lang"
-      }],
-      "ui_value": "XII secolo (prima del 1199 novembre 5) - (A )",
-      "xmlname": "title"
-    }, {
-      "attributes": [{
-        "ui_value": "eng",
-        "xmlname": "xml:lang"
-      }],
-      "ui_value": "Image",
-      "xmlname": "type"
-    }, {
+    },
+    [...]
+    {
       "ui_value": "PHAIDRA University of Padova",
       "xmlname": "publisher"
     }, {
