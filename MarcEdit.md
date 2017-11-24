@@ -11,8 +11,7 @@
 - [Introduzione a MarcEdit](#Cos'è)
 - [Funzioni](#Funzioni)
 - [Esercitazioni](#Proviamoci-insieme)
- -[Harvesting e conversione](#Harvesting-e-conversioni)
-
+ 
 
 
 ## Cos'è 
@@ -58,7 +57,7 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 * Selezionare: Harvest OAI record (raggiungibile anche da Add-ins)
 
 
-### Esempio: Harvesting e conversione
+### Harvesting e conversione
 1. OAI Data Provider PHAIDRA - BaseURL: https://fc.cab.unipd.it/oaiprovider/
 2. Richiamare la lista dei record del dataset Pergamene di Santa Maria delle Carceri: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
 
