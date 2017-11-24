@@ -29,6 +29,8 @@ Le operazioni di dividono in operazioni di `GET` per ottenere informazioni da PH
 
 Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo https://github.com/phaidra/phaidra-api/wiki/Documentation.
 
+***
+
 ## Comporre le URL per eseguire operazioni in PHAIDRA
 
 `https://phaidra.cab.unipd.it/api/` + `azione` + `?` + `nome_parametro=valore_parametro` + `&` + ...
@@ -39,19 +41,12 @@ Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`.
 
 ###### Azione delle PHAIDRA API
 
-È l'azione che si vuole compiere mediante le PHAIDRA API. Si compone di un prefisso che individua il tipo di azione da compiere ed il metodo delle API da invocare.
+È l'azione che si vuole compiere mediante le PHAIDRA API. Si compone di un prefisso che individua il tipo di azione da compiere ed il metodo delle API da invocare. Può essere composta come:
 
-Nel caso si voglia effettuare un'azione su uno specifico oggetto, l'azione sarà composta come:
+- `object/o:NNNNNN/` + `metodo_PHAIDRA_API`
+- `collection/o:NNNNNN/` + `metodo_PHAIDRA_API`
 
-`object/o:nnnnnn/` + `metodo_PHAIDRA_API`
-
-dove `o:nnnnnn` è l'identificatore dell'oggetto digitale in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi invocabili dalle PHAIDRA API.
-
-Nel caso si voglia effettuare un'azione su un oggetto di tipo collezione, l'azione sarà composta come:
-
-`collection/o:nnnnnn/` + `metodo_PHAIDRA_API`
-
-dove `o:nnnnnn` è l'identificatore della collezione in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi delle API invocabili.
+dove `o:NNNNNN` è l'identificatore dell'oggetto o della collezione in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi delle API invocabili.
 
 ###### Parametri della richiesta alle PHAIDRA API
 
@@ -67,106 +62,7 @@ I parametri dipendono dal metodo delle API invocato e possono essere opzionali.
 
 _Per ognuno dei punti seguenti copiate e incollate le URL in una nuova scheda del browser web._
 
-### 1. Uwmetadata di un oggetto
-
-Restituisce i medatati, secondo lo schema Uwmetadata, di un oggetto presente in PHAIDRA.
-
-`https://phaidra.cab.unipd.it/api/object/o:144939/uwmetadata?format=xml`
-
-| nome_parametro | valore_parametro |
-|:----------------:|:------------------:|
-| format         | xml              |
-
-```xml
-
-<ns0:uwmetadata xmlns:ns0="http://phaidra.univie.ac.at/XML/metadata/V1.0" xmlns:ns1="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0" xmlns:ns10="http://phaidra.univie.ac.at/XML/metadata/provenience/V1.0" xmlns:ns11="http://phaidra.univie.ac.at/XML/metadata/provenience/V1.0/entity" xmlns:ns12="http://phaidra.univie.ac.at/XML/metadata/digitalbook/V1.0" xmlns:ns13="http://phaidra.univie.ac.at/XML/metadata/etheses/V1.0" xmlns:ns2="http://phaidra.univie.ac.at/XML/metadata/extended/V1.0" xmlns:ns3="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/entity" xmlns:ns4="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/requirement" xmlns:ns5="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/educational" xmlns:ns6="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/annotation" xmlns:ns7="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/classification" xmlns:ns8="http://phaidra.univie.ac.at/XML/metadata/lom/V1.0/organization" xmlns:ns9="http://phaidra.univie.ac.at/XML/metadata/histkult/V1.0">
-  <ns1:general>
-    <ns1:identifier>o:144939</ns1:identifier>
-    <ns1:title language="it">XII secolo (prima del 1199 novembre 5) - (A )</ns1:title>
-    <ns1:language>la</ns1:language>
-    <ns1:description language="it">Recto.
-
-Sommario degli argomenti [in favore di S. Maria delle  Carceri] da provare in giudizio, relativi soprattutto all’appartenenza di Montagnana alla Scodosia, con i nominativi dei relativi testimoni.
-
-Scrittura semplice [A].
-
-Il documento era stato realizzato in due fogli (A e B), originariamente cuciti a formare un rodulus, come attestato da una nota tergale, ed oggi separati.
-
-“Le pergamene del Dipartimento di Storia dell’Università di Padova 1199-1236”, p.3-7.
-http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_base=SBP01</ns1:description>
-    <ns1:keyword language="it">Pergamena, S. Maria delle Carceri, Montagnana, Scodosia</ns1:keyword>
-    <ns1:coverage language="it">XII, Italia, Veneto, Padova </ns1:coverage>
-    <ns2:identifiers></ns2:identifiers>
-  </ns1:general>
-  <ns1:lifecycle>
-    <ns1:upload_date>2016-03-08T09:22:18.565Z</ns1:upload_date>
-    <ns1:status>44</ns1:status>
-    <ns2:peer_reviewed>no</ns2:peer_reviewed>
-    <ns1:contribute seq="0">
-      <ns1:role>1552154</ns1:role>
-      <ns1:entity seq="0">
-        <ns3:institution>Università di Padova - Biblioteca di Storia</ns3:institution>
-        <ns3:type>institution</ns3:type>
-      </ns1:entity>
-    </ns1:contribute>
-  </ns1:lifecycle>
-  <ns1:technical>
-    <ns1:format>image/jpeg</ns1:format>
-    <ns1:size>1348603</ns1:size>
-    <ns1:location>http://phaidra.cab.unipd.it/o:144939</ns1:location>
-    <ns1:requirement>
-      <ns1:orcomposite></ns1:orcomposite>
-    </ns1:requirement>
-  </ns1:technical>
-  <ns1:educational>
-    <ns1:educationals></ns1:educationals>
-  </ns1:educational>
-  <ns1:rights>
-    <ns1:cost>yes</ns1:cost>
-    <ns1:copyright>yes</ns1:copyright>
-    <ns1:license>1</ns1:license>
-  </ns1:rights>
-  <ns1:annotation>
-    <ns6:annotations>
-      <ns6:entity></ns6:entity>
-    </ns6:annotations>
-  </ns1:annotation>
-  <ns1:classification>
-    <ns1:purpose>70</ns1:purpose>
-  </ns1:classification>
-  <ns1:organization>
-    <ns8:orgassignment>
-      <ns8:faculty>BIB_CAB</ns8:faculty>
-      <ns8:department>BibliotecaStoria</ns8:department>
-    </ns8:orgassignment>
-    <ns8:curriculum></ns8:curriculum>
-  </ns1:organization>
-  <ns9:histkult>
-    <ns9:dimensions seq="0">
-      <ns9:resource>1557195</ns9:resource>
-      <ns9:dimension_unit>10881</ns9:dimension_unit>
-      <ns9:width>150</ns9:width>
-      <ns9:height>450</ns9:height>
-    </ns9:dimensions>
-    <ns9:reference_number>
-      <ns9:reference>10885</ns9:reference>
-      <ns9:number>4</ns9:number>
-    </ns9:reference_number>
-  </ns9:histkult>
-  <ns10:provenience>
-    <ns10:contribute>
-      <ns10:entity seq="0"></ns10:entity>
-      <ns10:location language="it">Biblioteca di Storia, Perg.Sto.1/A</ns10:location>
-    </ns10:contribute>
-  </ns10:provenience>
-  <ns12:digitalbook></ns12:digitalbook>
-  <ns13:etheses></ns13:etheses>
-</ns0:uwmetadata>
-```
-
-***
-
-### 2. Dublin Core di un oggetto
+### 1. Dublin Core di un oggetto
 
 Restituisce i metadati, secondo lo schema Dublin Core, di un oggetto presente in PHAIDRA.
 
@@ -177,7 +73,6 @@ Restituisce i metadati, secondo lo schema Dublin Core, di un oggetto presente in
 | format         | xml              |
 
 ```xml
-
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
   <dc:rights>All rights reserved</dc:rights>
   <dc:source>Biblioteca di Storia, Perg.Sto.1/A</dc:source>
@@ -291,68 +186,7 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 }
 ```
 
-***
-
-### 3. Identificatori di un oggetto
-
-Restituisce gli identificatori di un oggetto presente in PHAIDRA.
-
-`https://phaidra.cab.unipd.it/api/object/o:144939/id`
-
-```json
-{"alerts":[],"ids":["hdl:11168/11.144939"],"status":200}
-```
-
-***
-
-### 4. Oggetti membri di una collezione
-
-Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
-
-```json
-{
-  "alerts": [],
-  "metadata": {
-    "members": [{
-      "pid": "o:145794",
-      "pos": null
-    }, {
-      "pid": "o:147516",
-      "pos": null
-    }, {
-      "pid": "o:147426",
-      "pos": null
-    }, {
-      "pid": "o:145589",
-      "pos": null
-    }, {
-      "pid": "o:152059",
-      "pos": null
-    },
-    [...]
-    {
-      "pid": "o:147560",
-      "pos": null
-    }, {
-      "pid": "o:145585",
-      "pos": null
-    }, {
-      "pid": "o:145913",
-      "pos": null
-    }, {
-      "pid": "o:145226",
-      "pos": null
-    }, {
-      "pid": "o:147379",
-      "pos": null
-    }]
-  }
-}
-```
-
-***
-
-### 5. Metadati museali
+### 2. Metadati museali
 
 `https://phaidra.cab.unipd.it/api/object/o:333565/museo?format=xml`
 
@@ -446,7 +280,70 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
 ***
 
-### Esempi di applicazione delle PHAIDRA API
+### 3. Oggetti membri di una collezione
+
+Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
+
+```json
+{
+  "alerts": [],
+  "metadata": {
+    "members": [{
+      "pid": "o:145794",
+      "pos": null
+    }, {
+      "pid": "o:147516",
+      "pos": null
+    }, {
+      "pid": "o:147426",
+      "pos": null
+    },
+    [...]
+    {
+      "pid": "o:145913",
+      "pos": null
+    }, {
+      "pid": "o:145226",
+      "pos": null
+    }, {
+      "pid": "o:147379",
+      "pos": null
+    }]
+  }
+}
+```
+
+***
+
+## Proviamo alcune chiamate alle PHAIDRA API
+
+- _Ottenere il Dublin Core (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:46317](https://phaidra.cab.unipd.it/o:46317)
+
+   - baseurl: `https://phaidra.cab.unipd.it/api/`
+   - azione: `object/o:46317/dc`
+   - parametri: `format=xml`
+
+`https://phaidra.cab.unipd.it/api/` + `object/o:46317/dc` + `?` + `format=xml`
+
+- _Ottenere i metadati museali (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:72071](https://phaidra.cab.unipd.it/o:72071)
+
+   - baseurl: `https://phaidra.cab.unipd.it/api/`
+   - azione: `object/o:72071/museo`
+   - parametri: `format=xml`
+
+`https://phaidra.cab.unipd.it/api/` + `object/o:72071/museo` + `?` + `format=xml`
+
+- _Ottenere l'identificatore in PHAIDRA di tutti gli oggetti membri della collezione_ [https://phaidra.cab.unipd.it/o:268280](https://phaidra.cab.unipd.it/o:268280)
+
+   - baseurl: `https://phaidra.cab.unipd.it/api/`
+   - azione: `collection/o:268280/members`
+
+`https://phaidra.cab.unipd.it/api/` + `collection/o:268280/members`
+
+
+***
+
+## Esempi di applicazione delle PHAIDRA API
 
 Facendo uso dei metodi esposti dalle PHAIDRA API, è stato sviluppato un componente denominato **PHAIDRA Collection Viewer** che può essere incluso in un sito web esterno al fine di consentire la visualizzazione di una collezione presente in PHAIDRA.
 
