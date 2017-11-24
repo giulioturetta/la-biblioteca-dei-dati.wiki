@@ -11,6 +11,7 @@
 - [Le API di PHAIDRA](#le-api-di-phaidra)
 - [Comporre le URL per interrogare le PHAIDRA API](#comporre-le-url-per-interrogare-le-phaidra-api)
 - [Effettuare le richieste alle PHAIDRA API](#effettuare-le-richieste-alle-phaidra-api)
+- [Proviamo alcune chiamate alle PHAIDRA API](#proviamo-alcune-chiamate-alle-phaidra-api)
 - [Esempi di applicazione delle PHAIDRA API](#esempi-di-applicazione-delle-phaidra-api)
 
 ***
