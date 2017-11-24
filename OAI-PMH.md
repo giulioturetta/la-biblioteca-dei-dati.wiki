@@ -17,7 +17,6 @@
   - [ListIdentifiers](#3-listidentifiers)
   - [ListSets](#4-listsets)
   - [ListRecords](#5-listrecords)
-  - [ListRecords (di un Set)](#listrecords-di-un-set)
   - [GetRecord](#6-getrecord)
 ***
 
@@ -29,17 +28,17 @@ Il **Data provider** espone i dati strutturati secondo il protocollo OAI-PMH.
 
 Il **Service provider** raccoglie i dati (_harvesting_) interrogando tramite il protocollo OAI-PMH il Data provider.
 
-I record possono essere organizzati in Set per permettere un _harvesting_ selettivo.
+I record possono essere organizzati in **Set** per permettere un _harvesting_ selettivo.
 
 ## Interrogare un OAI Data provider
 
-Il Data provider è interrogabile mediante 6 verbi:
+Il Data provider è interrogabile tramite 6 verbi:
 
 1. Identify
 2. ListMetadataFormats
 3. ListIdentifiers
 4. ListSets
-5. ListRecords (tutti i record o di uno specifico Set)
+5. ListRecords
 6. GetRecord
 
 ## Comporre le URL per interrogare un OAI Data provider
@@ -47,22 +46,19 @@ Il Data provider è interrogabile mediante 6 verbi:
 `protocollo_HTTP` + `baseurl` + `?` + `nome_parametro=valore_parametro` + `&` + `nome_parametro=valore_parametro` + `&` + ...
 
 ###### Protocollo HTTP
-`https://` oppure `http://`
+- `https://`
+- `http://`
 
-###### PHAIDRA baseurl dell'oaiprovider
-`fc.cab.unipd.it/oaiprovider/`
+###### Baseurl
 
-###### Catalogo baseurl dell'oaiprovider
-`catalogo.unipd.it/oai/oai2.php`
+- PHAIDRA baseurl dell'oaiprovider: `fc.cab.unipd.it/oaiprovider/`
+- Catalogo baseurl dell'oaiprovider: `catalogo.unipd.it/oai/oai2.php`
 
 ###### Parametri della richiesta
-Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
-
-È sempre presente la coppia `verb=valore_parametro`.
-
-Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico).
-
-I parametri dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali.
+- Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve
+- È sempre presente la coppia `verb=valore_parametro`
+- Possono essere presenti altre coppie `nome_parametro=valore_parametro` separate dal carattere `&` (AND logico)
+- I parametri dipendono dal verbo con cui si interroga l'OAI provider e possono essere opzionali
 
 ## Effettuare le richieste all'OAI Data provider
 
@@ -237,18 +233,6 @@ Restituisce gli identificatori di tutti i record esposti dal Data provider.
   </header>
 <header>
 [...]
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100189</identifier>
-    <datestamp>2016-07-04T08:17:58Z</datestamp>
-  </header>
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:10018</identifier>
-    <datestamp>2017-03-04T15:04:24Z</datestamp>
-  </header>
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100190</identifier>
-    <datestamp>2016-07-04T08:17:58Z</datestamp>
-  </header>
 <resumptionToken cursor="0">X1332612804/1</resumptionToken>
 </ListIdentifiers>
 </OAI-PMH>
@@ -294,18 +278,6 @@ E' possibile scorrere le pagine dei risultati effettuando una nuova interrogazio
   </header>
 <header>
 [...]
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100798</identifier>
-    <datestamp>2016-07-04T08:18:17Z</datestamp>
-  </header>
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100799</identifier>
-    <datestamp>2016-07-04T08:18:17Z</datestamp>
-  </header>
-<header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:10079</identifier>
-    <datestamp>2017-03-04T15:12:48Z</datestamp>
-  </header>
 <resumptionToken cursor="500">X1332612804/3</resumptionToken>
 </ListIdentifiers>
 </OAI-PMH>
@@ -379,89 +351,6 @@ Restituisce tutti i dataset in cui sono raggruppati i record esposti dal Data pr
 ***
 
 ### 5. ListRecords
-
-Restituisce tutti i record esposti dal Data provider.
-
-| nome_parametro | valore_parametro       |
-|:----------------:|:------------------------:|
-| verb           | listRecords            |
-| metadataPrefix | oai_dc                 |
-
-###### PHAIDRA
-`http://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc`
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
-                             http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2017-11-20T17:05:41Z</responseDate>
-  <request verb="ListRecords" metadataPrefix="oai_dc">http://fc.cab.unipd.it/oaiprovider/</request>
-<ListRecords>
-<record>
-  <header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100074</identifier>
-    <datestamp>2016-07-04T08:17:53Z</datestamp>
-  </header>
-  <metadata>
-
-<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
-  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
-  <dc:coverage xml:lang="ita">Palermo</dc:coverage>
-  <dc:coverage xml:lang="ita">1870</dc:coverage>
-  <dc:language>ita</dc:language>
-  <dc:creator>Perez, G. (Giuseppe)</dc:creator>
-  <dc:date>2016-02-04T14:24:47.000Z</dc:date>
-  <dc:subject xml:lang="ita">BELF</dc:subject>
-  <dc:description xml:lang="ita">Palermo : Stab. tip. F. Lao, 1870
-
-http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_base=SBP01</dc:description>
-  <dc:identifier>http://phaidra.cab.unipd.it/o:100074</dc:identifier>
-  <dc:format>image/jpeg</dc:format>
-  <dc:format.extent>451885 bytes</dc:format.extent>
-  <dc:type>Page</dc:type>
-  <dc:title xml:lang="ita">Vocabolario siciliano-italiano</dc:title>
-  <dc:publisher>Stab. tip. F. Lao</dc:publisher>
-</oai_dc:dc>
-  </metadata>
-</record>
-[...]
-<record>
-  <header>
-    <identifier>info:fedora/oai:cab.unipd.it:o:100190</identifier>
-    <datestamp>2016-07-04T08:17:58Z</datestamp>
-  </header>
-  <metadata>
-
-<oai_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
-  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
-  <dc:coverage xml:lang="ita">Palermo</dc:coverage>
-  <dc:coverage xml:lang="ita">1870</dc:coverage>
-  <dc:language>ita</dc:language>
-  <dc:creator>Perez, G. (Giuseppe)</dc:creator>
-  <dc:date>2016-02-04T14:36:04.000Z</dc:date>
-  <dc:subject xml:lang="ita">BELF</dc:subject>
-  <dc:description xml:lang="ita">Palermo : Stab. tip. F. Lao, 1870
-
-http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PAL0051674&amp;local_base=SBP01</dc:description>
-  <dc:identifier>http://phaidra.cab.unipd.it/o:100190</dc:identifier>
-  <dc:format>image/jpeg</dc:format>
-  <dc:format.extent>448583 bytes</dc:format.extent>
-  <dc:type>Page</dc:type>
-  <dc:title xml:lang="ita">Vocabolario siciliano-italiano</dc:title>
-  <dc:publisher>Stab. tip. F. Lao</dc:publisher>
-</oai_dc:dc>
-  </metadata>
-</record>
-<resumptionToken cursor="0">X43109165/1</resumptionToken>
-</ListRecords>
-</OAI-PMH>
-```
-
-***
-
-### ListRecords (di un Set)
 
 Restituisce tutti i record membri di un Set.
 
@@ -566,7 +455,7 @@ Restituisce uno specifico record individuato dal suo identificatore.
 |:----------------:|:------------------------:|
 | verb           | listRecords            |
 | metadataPrefix | oai_dc                 |
-| identifier     | `info:fedora/oai:cab.unipd.it:o:nnnnnnn`|
+| identifier     | `info:fedora/oai:cab.unipd.it:o:NNNNNN`|
 
 ###### PHAIDRA
 `http://fc.cab.unipd.it/oaiprovider/?verb=GetRecord&metadataPrefix=oai_dc&identifier=info:fedora/oai:cab.unipd.it:o:145514`
