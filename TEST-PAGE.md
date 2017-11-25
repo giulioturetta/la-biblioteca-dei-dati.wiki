@@ -270,3 +270,46 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=CFI0908263&amp;local_bas
       </ns1:entity>
     </ns1:contribute>
 ```
+
+```xml
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:coverage xml:lang="deu">Cassel, [1879-1901]</dc:coverage>
+  <dc:language>lat</dc:language>
+  <dc:creator>Zittel, K. (Karl Alfred)</dc:creator>
+  <dc:date>2013-05-08T08:47:43.629Z</dc:date>
+  <dc:subject xml:lang="ita">Paleontologia, Molluschi, Cefalopodi</dc:subject>
+  <dc:description xml:lang="ita">Tavola 24
+La tavola parietale contiene 10 figure con didascalia</dc:description>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:12566</dc:identifier>
+  <dc:format>carta murale</dc:format>
+  <dc:format>image/jpeg</dc:format>
+  <dc:title xml:lang="lat">Mollusca. Cephalopoda. Tetrabranchiata</dc:title>
+  <dc:type>Image</dc:type>
+  <dc:publisher>Fischer, T. (Th.)</dc:publisher>
+  <dc:relation>Palaeontologische Wandtafel. Raccolta di n. 64 tavole parietali della Biblioteca di Geoscienze. In origine erano montate su asticelle di legno e utilizzate per la didattica. La collezione completa è costituita da 74 tavole.
+{link}http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV1363635&amp;local_base=SBP01{/link}</dc:relation>
+  <dc:source>Biblioteca di Geoscienze. Cassettiera TVP</dc:source> 
+</oai_dc:dc>
+```
+
+
+```xml
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:coverage xml:lang="deu">Cassel, [1879-1901]</dc:coverage>
+  <dc:language>lat</dc:language>
+  <dc:creator>Zittel, K. (Karl Alfred)</dc:creator>
+  <dc:date>2013-05-08T08:47:43.629Z</dc:date>
+  <dc:subject xml:lang="ita">Paleontologia, Molluschi, Cefalopodi</dc:subject>
+  <dc:description xml:lang="ita">Tavola 24
+La tavola parietale contiene 10 figure con didascalia</dc:description>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:12566</dc:identifier>
+  <dc:format>carta murale</dc:format>
+  <dc:format>image/jpeg</dc:format>
+  <dc:title xml:lang="lat">Mollusca. Cephalopoda. Tetrabranchiata</dc:title>
+  <dc:type>Image</dc:type>
+  <dc:publisher>Fischer, T. (Th.)</dc:publisher>
+  <dc:relation>Palaeontologische Wandtafel. Raccolta di n. 64 tavole parietali della Biblioteca di Geoscienze. In origine erano montate su asticelle di legno e utilizzate per la didattica. La collezione completa è costituita da 74 tavole.
+{link}http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV1363635&amp;local_base=SBP01{/link}</dc:relation>
+  <dc:source>Biblioteca di Geoscienze. Cassettiera TVP</dc:source> 
+</oai_dc:dc>
+```
