@@ -294,29 +294,35 @@ Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
 ## Proviamo alcune chiamate alle PHAIDRA API
 
-- _Ottenere il Dublin Core (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:46317](https://phaidra.cab.unipd.it/o:46317)
+**1.** _Ottenere il Dublin Core (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:46317](https://phaidra.cab.unipd.it/o:46317)
 
    - baseurl: `https://phaidra.cab.unipd.it/api/`
    - azione: `object/o:46317/dc`
    - parametri: `format=xml`
 
-`https://phaidra.cab.unipd.it/api/` + `object/o:46317/dc` + `?` + `format=xml`
+   `https://phaidra.cab.unipd.it/api/` + `object/o:46317/dc` + `?` + `format=xml`
 
-- _Ottenere i metadati museali (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:72071](https://phaidra.cab.unipd.it/o:72071)
+**2.** _Ottenere il Dublin Core (in formato JSON) dell'oggetto_ [https://phaidra.cab.unipd.it/o:46317](https://phaidra.cab.unipd.it/o:46317)
+
+   - baseurl: `https://phaidra.cab.unipd.it/api/`
+   - azione: `object/o:46317/dc`
+
+   `https://phaidra.cab.unipd.it/api/` + `object/o:46317/dc`
+
+**3.** _Ottenere i metadati museali (come documento XML) dell'oggetto_ [https://phaidra.cab.unipd.it/o:72071](https://phaidra.cab.unipd.it/o:72071)
 
    - baseurl: `https://phaidra.cab.unipd.it/api/`
    - azione: `object/o:72071/museo`
    - parametri: `format=xml`
 
-`https://phaidra.cab.unipd.it/api/` + `object/o:72071/museo` + `?` + `format=xml`
+   `https://phaidra.cab.unipd.it/api/` + `object/o:72071/museo` + `?` + `format=xml`
 
-- _Ottenere l'identificatore in PHAIDRA di tutti gli oggetti membri della collezione_ [https://phaidra.cab.unipd.it/o:268280](https://phaidra.cab.unipd.it/o:268280)
+**4.** _Ottenere l'identificatore in PHAIDRA (in formato JSON) di tutti gli oggetti membri della collezione_ [https://phaidra.cab.unipd.it/o:268280](https://phaidra.cab.unipd.it/o:268280)
 
    - baseurl: `https://phaidra.cab.unipd.it/api/`
    - azione: `collection/o:268280/members`
 
-`https://phaidra.cab.unipd.it/api/` + `collection/o:268280/members`
-
+   `https://phaidra.cab.unipd.it/api/` + `collection/o:268280/members`
 
 ***
 
