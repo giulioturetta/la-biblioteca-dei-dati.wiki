@@ -38,14 +38,14 @@ Le documentazione completa delle API di PHAIDRA è consultabile all’indirizzo 
 
 ###### Baseurl delle PHAIDRA API
 
-Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`.
+- Ogni chiamata alle PHAIDRA API inizia con `https://phaidra.cab.unipd.it/api/`.
 
 ###### Azione delle PHAIDRA API
 
 È l'azione che si vuole compiere mediante le PHAIDRA API. Si compone di un prefisso che individua il tipo di azione da compiere ed il metodo delle API da invocare. Può essere composta come:
 
-- `object/o:NNNNNN/` + `metodo_PHAIDRA_API`
-- `collection/o:NNNNNN/` + `metodo_PHAIDRA_API`
+  - `object/o:NNNNNN/` + `metodo_PHAIDRA_API`
+  - `collection/o:NNNNNN/` + `metodo_PHAIDRA_API`
 
 dove `o:NNNNNN` è l'identificatore dell'oggetto o della collezione in PHAIDRA e `metodo_PHAIDRA_API` è uno dei metodi delle API invocabili.
 
