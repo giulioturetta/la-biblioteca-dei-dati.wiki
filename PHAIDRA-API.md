@@ -51,11 +51,10 @@ dove `o:NNNNNN` è l'identificatore dell'oggetto o della collezione in PHAIDRA e
 
 ###### Parametri della richiesta alle PHAIDRA API
 
-Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno essere elaborate dal server che le riceve.
-
-Se è presente più di una coppia `nome_parametro=valore_parametro`, le coppie dovranno essere separate dal carattere `&` (AND logico).
-
-I parametri dipendono dal metodo delle API invocato e possono essere opzionali. 
+- Il carattere `?` indica che le coppie `nome_parametro=valore_parametro` saranno aggiunte alla richiesta e dovranno 
+essere elaborate dal server che le riceve.
+- Se è presente più di una coppia `nome_parametro=valore_parametro`, le coppie dovranno essere separate dal carattere `&` (AND logico).
+- I parametri dipendono dal metodo delle API invocato e possono essere opzionali. 
 
 ***
 
