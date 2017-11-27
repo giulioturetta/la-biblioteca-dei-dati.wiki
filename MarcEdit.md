@@ -11,7 +11,6 @@
 
 **Sommario**
 - [Introduzione a MarcEdit](#Cos'è)
-- [Funzioni](#Funzioni)
 - [Esercitazioni](#Proviamoci-insieme)
  
 
@@ -59,7 +58,7 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 #### Harvesting e conversione
 * Richiamare la lista dei set del Data Provider PHAIDRA https://fc.cab.unipd.it/oaiprovider/?verb=ListSets
 * Richiamare alcuni set (setSpec): tavole-parietali-anonime | zoologische-wandtafeln-leuckar | collection-remy-perrier-cepede | PSMC... ecc.: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=INSERIRE-setSpec&metadataPrefix=oai_dc
-* Identificare un set privo di collegamenti URL al Catalogo registrato in **<dc:description></dc:description> o in <dc:source></dc:source>
+* Identificare un set privo di collegamenti URL al Catalogo registrato di norma, se presente, in **<dc:description></dc:description>** o in **<dc:source></dc:source>**
 * Esempi:
 - set **Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc 
 - set **collection-remy-perrier-cepede**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=collection-remy-perrier-cepede&metadataPrefix=oai_dc 
@@ -102,19 +101,20 @@ http://catalogo.unipd.it/F?func=find-c&ccl_term=IDN=PUV0777252&local_base=SBP01<
 * Set Name: inserire il setSpec del set che si intende _harvestare_, per esempio: **PSMC**
 * Metadata: dal menu a tendina selezionare lo schema di metadati dell'OAI che nel caso di PHAIDRA è &metadataPrefix=oai_dc, quindi Dublin Core. Gli schemi supportati dalle conversioni MarcEdit sono: Dublin Core, MODS, OAI_MARC, MARCXML
 
-_Richiamare data provider polo VEA che espone i metadati anche in oai_unimarc_:
+_Richiamare data provider che espone i metadati anche in oai_unimarc_:
 - _http://polovea.sebina.it/SebinaOpac/OAIHandler?verb=ListMetadataFormats_
 - _http://polovea.sebina.it/SebinaOpac/OAIHandler?verb=ListRecords&metadataPrefix=oai_unimarc&set=gr_UNIVE_
 
-* in **Crosswalk** cliccare sulla cartella a dex del box e aprire la directory **MarcEdit XSLT**
+* in **Crosswalk** cliccare sulla cartella a destra del box e aprire la directory/cartella gialla **MarcEdit XSLT**
 * scorrere la lista di schemi di conversione disponibili
 
 _Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL_
 
-* selezionare 
-* confermare OK e avvio harvesting
+* selezionare la conversione **OAIDCtoMARCXML**
+* confermare OK e avviare il processo di _harvesting_ e conversione in MARCXML
 
-6.  Si apre il MarcEditor visualizzando i record sorgente oai_dc convertiti in MARC21
+6.  Si apre il MarcEditor visualizzando i record sorgente oai_dc convertiti in MARC21 https://www.loc.gov/marc/bibliographic/
+
 ```
 =LDR  01686 am a  002053u     
 =042  \\$adc
@@ -152,9 +152,9 @@ _Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione
 ```
 
 
-| nome_parametro | valore_parametro |
+| MARC21XML        | UNIMARC          |
 |:----------------:|:------------------:|
-| verb           | Identify     |
+| 245  00$a        | 200  1\$a        |
 
 
 8. Esito della conversione e analisi del tracciato MARC target
@@ -168,13 +168,19 @@ _Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione
 
 12. Aprire il file UNIMARC in MarcEditor e analizzare il tracciato convertito
 
-13. Visualizzare il file UNIMARC in ALeph
+13. _Visualizzare il file UNIMARC in ALeph_
 
-14. Domanda: è possibile perfezionare/personalizzare oppure correggere lo schema di conversione OAIDCtoMARCXML?
+14. **Domanda: è possibile perfezionare/personalizzare oppure correggere lo schema di conversione OAIDCtoMARCXML?**
 
-15. Predisporre OAIDCtoUNIMARCXML.xsl e ripetere la procedura di Harvesting
+15. Aprire la directory **MarcEdit XSLT** quindi selezionare la conversione **OAIDCtoMARCXML**
 
-16: Paragonare l'esito della conversione MARC212UNIMARC di MarcEdit con la procedura di conversione Aleph
+16. Col tasto destro del mouse aprire il file **OAIDCtoMARCXML** in Notepad++ (edit with)
+
+15. Modificare **OAIDCtoMARCXML** 2 **OAIDCtoUNIMARCXML**, quindi ripetere la procedura di _harvesting_ e conversione
+
+16. Applicare funzioni di editing
+
+17. Salvare il file in *.mrc
 
 Discussione
 
