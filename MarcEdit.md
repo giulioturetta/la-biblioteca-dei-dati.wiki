@@ -2,6 +2,8 @@
 
 **Obiettivi**
 - Avvio all'uso di un editor di metadati
+- Utilizzare funzioni di harvesting di metadati
+- Esplorare la directory XSLT
 - Eseguire operazioni di conversione
 - Eseguire operazioni di editing 
 
@@ -34,7 +36,7 @@ MarcEdit 7 (versione in uso MarcEdit 6)
 * **MARC SQL Explorer**:  include un SQL Explorer — uno strumento che consente di esportare dati nel proprio SQLite o dati MySQL e attivare queries SQL per estrarre informazioni
 * **MARC validator**:  include strumenti di validazione dei dati MARC e di identificazione di dati MARC strutturati non correttamente 
 * In più:  ogni azione di divisione, unione e organizzazione dei dati in formati eterogenei
-* --> aggiungere BIBFRAME
+* BIBFRAME
 
 ## Documentazione
 
@@ -50,15 +52,18 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 ## Proviamoci insieme
 
 ### Iniziare
-
-
-* NB: **Tools** > **Preferences** è possibile selezionare fino a max 4 programmi
+* Da Start Menu aprire MarcEdit
 * Selezionare: **Harvest OAI record** (raggiungibile anche da Add-ins)
+* NB: **Tools** > **Preferences** è possibile selezionare fino a max 4 programmi
 
+#### Harvesting e conversione
+* Richiamare la lista dei set del Data Provider PHAIDRA https://fc.cab.unipd.it/oaiprovider/?verb=ListSets
+* Richiamare alcuni set (setSpec): tavole-parietali-anonime | zoologische-wandtafeln-leuckar | collection-remy-perrier-cepede | PSMC... ecc.: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=INSERIRE-setSpec&metadataPrefix=oai_dc
+* Identificare un set privo di collegamenti URL al Catalogo registrato in **<dc:description></dc:description> o in <dc:source></dc:source>
+* Esempi:
+- set **Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc 
+- set **collection-remy-perrier-cepede**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=collection-remy-perrier-cepede&metadataPrefix=oai_dc 
 
-### Harvesting e conversione
-1. OAI Data Provider PHAIDRA - BaseURL: https://fc.cab.unipd.it/oaiprovider/
-2. Richiamare la lista dei record del dataset** Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
 
 ```xml
 <OAI-PMH xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/                              http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2017-11-21T17:19:08Z</responseDate><request verb="ListRecords" metadataPrefix="oai_dc" set="PSMC">https://fc.cab.unipd.it/oaiprovider/</request><ListRecords><record><header><identifier>info:fedora/oai:cab.unipd.it:o:145514</identifier><datestamp>2017-10-23T08:14:59Z</datestamp>
@@ -89,21 +94,24 @@ http://catalogo.unipd.it/F?func=find-c&ccl_term=IDN=PUV0777252&local_base=SBP01<
 </oai_dc:dc></metadata>
 </record>
 ```
-3. Aprire MarcEdit
-4. Selezionare Harvest OAI Record
 
-inserire immagine
+1. Aprire MarcEdit
+2. Selezionare Harvest OAI Records
+3. In **Metadata Harvester** compilare i seguenti campi:
+* Server: inserire la BaseURL OAI-PMH di PHAIDRA: https://fc.cab.unipd.it/oaiprovider/
+* Set Name: inserire il setSpec del set che si intende _harvestare_, per esempio: **PSMC**
+* Metadata: dal menu a tendina selezionare lo schema di metadati dell'OAI che nel caso di PHAIDRA è &metadataPrefix=oai_dc, quindi Dublin Core. Gli schemi supportati dalle conversioni MarcEdit sono: Dublin Core, MODS, OAI_MARC, MARCXML
 
-5. Nella maschera Harvest OAI Data inserire:
-* Server = BaseURL OAI PHAIDRA
-* Set Name = il codice setSpec della collezione PHAIDRA che si intende "harvestare"
-* Metadata = lo schema di metadati dell'OAI, nel caso PHAIDRA &metadataPrefix=oai_dc, quindi Dublin Core
+_Richiamare data provider polo VEA che espone i metadati anche in oai_unimarc_:
+- _http://polovea.sebina.it/SebinaOpac/OAIHandler?verb=ListMetadataFormats_
+- _http://polovea.sebina.it/SebinaOpac/OAIHandler?verb=ListRecords&metadataPrefix=oai_unimarc&set=gr_UNIVE_
 
-_Provare con harvesting da data provider polo VEA che espone i metadati anche in oai_unimarc_
+* in **Crosswalk** cliccare sulla cartella a dex del box e aprire la directory **MarcEdit XSLT**
+* scorrere la lista di schemi di conversione disponibili
 
-* in Crosswalk selezionare il codice di conversione "OAIDCtoMARCXML.xsl"
-* aprire la directory MarcEdit XSLT e scorrere i diversi schemi di conversione
-* Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL
+_Nota: file xsl, eXtensible Stylesheet Language, è il linguaggio di descrizione dei fogli di stile XML sviluppato e mantenuto dal consorzio W3C: https://en.wikipedia.org/wiki/XSL_
+
+* selezionare 
 * confermare OK e avvio harvesting
 
 6.  Si apre il MarcEditor visualizzando i record sorgente oai_dc convertiti in MARC21
@@ -142,6 +150,13 @@ _Provare con harvesting da data provider polo VEA che espone i metadati anche in
 =787  0\$nhttp://phaidra.cab.unipd.it/o:152073
 =856  41$uhttp://phaidra.cab.unipd.it/o:145556$zConnect to this object online.
 ```
+
+
+| nome_parametro | valore_parametro |
+|:----------------:|:------------------:|
+| verb           | Identify     |
+
+
 8. Esito della conversione e analisi del tracciato MARC target
 * illustrare azioni di editing
 
@@ -169,8 +184,35 @@ Discussione
 
 ### Esempio: Editare record MARC (illustrato in parte in Esempio Harvesting&Conversione)
 
-
-
+###
+```
+000000000 FMT   L BK
+000000000 LDR   L -----nbm0-22------i-450-
+000000000 100   L $$a--------f--------km-y0itay50------ba
+000000000 1010  L $$a
+000000000 102   L $$a
+000000000 106   L $$ah
+000000000 140   L $$- $$a
+000000000 141   L $$- $$a $$5
+000000000 2001  L $$a1200 marzo 8, S. Maria delle Carceri, in capitulo$$bmanoscritto$$e $$f $$g
+000000000 210   L $$a $$cPHAIDRA University of Padova.$$d
+000000000 215   L $$a $$c $$d
+000000000 300   L $$alat
+000000000 312   L $$a $$9
+000000000 314   L $$a $$9
+000000000 316   L $$a $$5
+000000000 317   L $$a $$5
+000000000 330   L $$aRecto. Uberto chierico, sindaco e procuratore della chiesa di S. Maria di Montagnana, con il consenso dei suoi fratres, rinuncia all’appello da lui stesso presentato contro la sentenza emanata da Gerardo, vescovo di Padova, a favore della chiesa di S. Maria delle Carceri sulle decime novalium di Montagnana, riservandosi tuttavia lo ius in quartisio e ne promette l’osservanza a don Giovanni, preposto della controparte, con la fideiussione di prete Damiano. Lo stesso giorno, il medesimo ripete l’identico atto a d. Livaldo, priore della chiesa di S. Maria delle Carceri. Il 12 aprile successivo confermano e consentono due altri chierici di S. Maria di Montagnana. Originale (A). “Le pergamene del Dipartimento di Storia dell’Università di Padova 1199-1236” p. 32-34 http://catalogo.unipd.it/F?func=find-c&ccl_term=IDN=PUV0777252&local_base=SBP01
+000000000 48800 L $$1001$$12001
+000000000 48800 L $$1001$$12001
+000000000 50010 L $$a $$3
+000000000 5171  L $$a $$9
+000000000 620   L $$a $$dPadova$$3CAGL002595
+000000000 700 1 L $$aUniversità di Padova - Biblioteca di Storia$$b $$3 $$g(Digitiser)
+000000000 701 1 L $$a $$b $$3
+000000000 801 0 L $$aIT$$bPUV$$gREICAT
+000000000 85641 L $$uhttp://phaidra.cab.unipd.it/o:145514$$zConnect to this object online.
+```
 
 
 
