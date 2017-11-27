@@ -51,17 +51,16 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 
 ### Iniziare
 
-**Inserire immagine con set di programmi MarcEdit**
 
-* E' possibile selezionare fino a max 4 programmi
-* Selezionare: Harvest OAI record (raggiungibile anche da Add-ins)
+* In **Tools **> **Preferences **è possibile selezionare fino a max 4 programmi
+* Selezionare: **Harvest OAI record** (raggiungibile anche da Add-ins)
 
 
 ### Harvesting e conversione
 1. OAI Data Provider PHAIDRA - BaseURL: https://fc.cab.unipd.it/oaiprovider/
-2. Richiamare la lista dei record del dataset Pergamene di Santa Maria delle Carceri: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
+2. Richiamare la lista dei record del dataset** Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc
 
-```
+```xml
 <OAI-PMH xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/                              http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2017-11-21T17:19:08Z</responseDate><request verb="ListRecords" metadataPrefix="oai_dc" set="PSMC">https://fc.cab.unipd.it/oaiprovider/</request><ListRecords><record><header><identifier>info:fedora/oai:cab.unipd.it:o:145514</identifier><datestamp>2017-10-23T08:14:59Z</datestamp>
 <setSpec>PSMC</setSpec>
 </header><metadata><oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
