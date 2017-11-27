@@ -2,8 +2,8 @@
 
 **Obiettivi**
 - Avvio all'uso di un editor di metadati
-- 
-- 
+- Eseguire operazioni di conversione
+- Eseguire operazioni di editing 
 
 ***
 
@@ -52,7 +52,7 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 ### Iniziare
 
 
-* In **Tools **> **Preferences **è possibile selezionare fino a max 4 programmi
+* NB: **Tools** > **Preferences** è possibile selezionare fino a max 4 programmi
 * Selezionare: **Harvest OAI record** (raggiungibile anche da Add-ins)
 
 
