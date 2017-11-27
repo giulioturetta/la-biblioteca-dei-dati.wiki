@@ -311,3 +311,94 @@ La tavola parietale contiene 10 figure con didascalia</dc:description>
   <dc:source>Biblioteca di Geoscienze. Cassettiera TVP</dc:source> 
 </oai_dc:dc>
 ```
+
+
+```xml
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>All rights reserved</dc:rights>
+  <dc:source>http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUVE004291&amp;local_base=SBP01</dc:source>
+  <dc:coverage xml:lang="ita">1751-1800</dc:coverage>
+  <dc:language>ita</dc:language>
+  <dc:subject xml:lang="ita">Marco Carburi (1731-1808), ex libris, aquila coronata, ulivo, spada, stelle</dc:subject>
+  <dc:description xml:lang="ita">&quot;Pleraque videntur&quot; &quot;Le Comte de Carburi&quot;.
+
+Ex libris araldico.
+
+Marco Carburi (Cefalonia 1731 - Padova 1808) primo professore di Chimica presso l&apos;Università di Padova (1759). 
+
+Riferimenti: Bragaglia 793; Gelli p.79; Virtueller Kupferstichkabinett  http://diglib.hab.de/?grafik=exlib-berlepsch-18-2-00533
+.
+
+catalogo in linea: http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUVE001581&amp;local_base=SBP01
+</dc:description>
+  <dc:description xml:lang="ita">Ex libris di Marco Carburi (Cefalonia 1731 - Padova 1808) primo professore di Chimica presso l&apos;Università di Padova (1759)</dc:description>
+  <dc:identifier>hdl:11168/11.58709</dc:identifier>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:58709</dc:identifier>
+  <dc:format>image/jpeg (488578 bytes)</dc:format>
+  <dc:format>other (depth: 74 mm, height: 92 mm)</dc:format>
+  <dc:relation>http://phaidra.cab.unipd.it/o:58715</dc:relation>
+  <dc:title xml:lang="ita">Ex libris di Marco Carburi </dc:title>
+  <dc:type xml:lang="eng">Image</dc:type>
+  <dc:publisher>PHAIDRA University of Padova</dc:publisher>
+  <dc:contributor>Università di Padova - Biblioteca medica &apos;Vincenzo Pinali&apos; antica (Digitiser)</dc:contributor>
+</oai_dc:dc>
+```
+
+```xml
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>All rights reserved</dc:rights>
+  <dc:source>Museo Botanico, cassettiera</dc:source>
+  <dc:coverage xml:lang="ita">Fine Ottocento-primi Novecento</dc:coverage>
+  <dc:language>deu</dc:language>
+  <dc:creator>Zippel, H.</dc:creator>
+  <dc:creator>Thomé, W.</dc:creator>
+  <dc:creator>Bollmann, C.</dc:creator>
+  <dc:subject xml:lang="ita">Cotone, Botanica</dc:subject>
+  <dc:description xml:lang="ita">Ausländische Kulturpflanzen in farbigen Wandtafeln. Abteilung I. Tafel 1. La tavola raffigura la pianta intera, particolari dei fiori, il frutto e i semi </dc:description>
+  <dc:description xml:lang="ita">Pulito nel 2014</dc:description>
+  <dc:identifier>hdl:11168/11.59367</dc:identifier>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:59367</dc:identifier>
+  <dc:format>image/jpeg (1713687 bytes)</dc:format>
+  <dc:format>wallchart (width: 50 cm, height: 70 cm)</dc:format>
+  <dc:relation>http://phaidra.cab.unipd.it/o:62504</dc:relation>
+  <dc:title xml:lang="deu">Krautige Baumwolle (Gossypium herbaceum L. var.hirsutum)</dc:title>
+  <dc:type xml:lang="eng">Image</dc:type>
+  <dc:publisher>Friedrich Vieweg &amp; Sohn</dc:publisher>
+  <dc:publisher>PHAIDRA University of Padova</dc:publisher>
+  <dc:contributor>Barollo, Michele (Digitiser)</dc:contributor>
+  <dc:contributor>Citon, Simone (Digitiser)</dc:contributor>
+  <dc:contributor>Marcucci, Rossella (Editor of compilation)</dc:contributor>
+</oai_dc:dc>
+```
+
+
+```xml
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</dc:rights>
+  <dc:source>P0503 - Biblioteca Maldura ITAL.B.II.H.  15</dc:source>
+  <dc:source>P0503 - Biblioteca Maldura LING.LAR.109.1</dc:source>
+  <dc:source>P0503 - Biblioteca Maldura ST.LING.IT..A.IV.  28</dc:source>
+  <dc:source>Fanfani, Pietro, et al., 1: Vocabolario domestico. Milano, P. Carrara, 1883, VII, 576 p. ; 21 cm..</dc:source>
+  <dc:source>http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=CAG0090572&amp;local_base=SBP01</dc:source>
+  <dc:coverage xml:lang="ita">Milano</dc:coverage>
+  <dc:coverage xml:lang="ita">stampa 1883</dc:coverage>
+  <dc:language>ita</dc:language>
+  <dc:creator>Fanfani, Pietro</dc:creator>
+  <dc:creator>Frizzi, Giuseppe</dc:creator>
+  <dc:subject xml:lang="ita">BELF</dc:subject>
+  <dc:date>1883</dc:date>
+  <dc:description xml:lang="ita">Milano : P. Carrara, stampa 1883
+
+Fa parte di: Nuovo vocabolario metodico della lingua italiana
+
+http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=CAG0090572&amp;local_base=SBP01</dc:description>
+  <dc:identifier>hdl:11168/11.100687</dc:identifier>
+  <dc:identifier>http://phaidra.cab.unipd.it/o:100687</dc:identifier>
+  <dc:format>application/pdf (175417522 bytes)</dc:format>
+  <dc:relation>http://phaidra.cab.unipd.it/o:109550</dc:relation>
+  <dc:title xml:lang="ita">1: Vocabolario domestico</dc:title>
+  <dc:type xml:lang="eng">Book</dc:type>
+  <dc:publisher>P. Carrara</dc:publisher>
+  <dc:publisher>PHAIDRA University of Padova</dc:publisher>
+</oai_dc:dc>
+```
