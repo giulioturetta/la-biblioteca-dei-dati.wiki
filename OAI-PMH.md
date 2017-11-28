@@ -453,7 +453,7 @@ Restituisce uno specifico record individuato dal suo identificatore.
 
 | nome_parametro | valore_parametro       |
 |:----------------:|:------------------------:|
-| verb           | listRecords            |
+| verb           | GetRecords            |
 | metadataPrefix | oai_dc                 |
 | identifier     | `info:fedora/oai:cab.unipd.it:o:NNNNNN`|
 
