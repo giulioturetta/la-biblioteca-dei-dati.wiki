@@ -10,8 +10,8 @@
 ***
 
 **Sommario**
-- [Introduzione a MarcEdit](#Cos'è)
-- [Esercitazioni](#Proviamoci-insieme)
+- [Introduzione a MarcEdit](#cos%C3%A8)
+- [Esercitazioni](#proviamoci-insieme)
  
 
 
