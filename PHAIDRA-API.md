@@ -260,6 +260,8 @@ Solitamente nel browser un testo in formato JSON viene visualizzato come un'unic
 
 Restituisce gli oggetti membri di una collezione presente in PHAIDRA.
 
+`https://phaidra.cab.unipd.it/api/collection/o:152073/members`
+
 ```json
 {
   "alerts": [],
