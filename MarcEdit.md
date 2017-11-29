@@ -59,9 +59,9 @@ LibGuide MarcEdit, a cura della University of Illinois: http://guides.library.il
 * Richiamare la lista dei set del Data Provider PHAIDRA https://fc.cab.unipd.it/oaiprovider/?verb=ListSets
 * Richiamare alcuni set (setSpec): tavole-parietali-anonime | zoologische-wandtafeln-leuckar | collection-remy-perrier-cepede | PSMC... ecc.: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=INSERIRE-setSpec&metadataPrefix=oai_dc
 * Identificare un set privo di collegamenti URL al Catalogo registrato di norma, se presente, in **<dc:description></dc:description>** o in **<dc:source></dc:source>**
-* Esempi:
-- set **Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc 
-- set **collection-remy-perrier-cepede**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=collection-remy-perrier-cepede&metadataPrefix=oai_dc 
+- Esempi:
+  - set **Pergamene di Santa Maria delle Carceri**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=PSMC&metadataPrefix=oai_dc 
+  - set **collection-remy-perrier-cepede**: https://fc.cab.unipd.it/oaiprovider/?verb=ListRecords&set=collection-remy-perrier-cepede&metadataPrefix=oai_dc 
 
 
 ```xml
