@@ -334,3 +334,7 @@ Facendo uso dei metodi esposti dalle PHAIDRA API, è stato sviluppato un compone
 [http://mostre.cab.unipd.it/paleo/it/14/le-tavole-parietali-di-karl-alfred-von-zittel](http://mostre.cab.unipd.it/paleo/it/14/le-tavole-parietali-di-karl-alfred-von-zittel)
 
 [http://mostre.cab.unipd.it/illustrazione-botanica/it/18/piante-del-r-orto-di-padova](http://mostre.cab.unipd.it/illustrazione-botanica/it/18/piante-del-r-orto-di-padova)
+
+***
+
+#### Vai alla prossima esercitazione [OAI-PMH](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/OAI-PMH)
