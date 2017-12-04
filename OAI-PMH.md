@@ -507,3 +507,7 @@ http://catalogo.unipd.it/F?func=find-c&amp;ccl_term=IDN=PUV0777252&amp;local_bas
 
 </GetRecord></OAI-PMH>
 ```
+
+***
+
+#### Vai alla prossima esercitazione [MarcEdit](https://github.com/GiulioTuretta/la-biblioteca-dei-dati/wiki/MarcEdit)
