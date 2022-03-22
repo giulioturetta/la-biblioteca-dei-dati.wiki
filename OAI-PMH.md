@@ -204,7 +204,7 @@ Restituisce gli identificatori di tutti i record esposti dal Data provider.
 
 | nome_parametro | valore_parametro |
 |:----------------:|:------------------:|
-| verb           | listIdentifiers  |
+| verb           | ListIdentifiers  |
 | metadataPrefix | oai_dc           |
 
 ###### PHAIDRA
